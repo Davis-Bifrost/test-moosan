@@ -1,0 +1,111 @@
+[
+	{
+		"label": {
+			"en-my": "Dashboard",
+			"zh-my": "仪表盘",
+			"zh-cn": "仪表盘"
+		},
+		"path": "/dashboard",
+		"isShow": true
+	},
+
+	{
+		"label": {
+			"en-my": "Mall",
+			"zh-my": "商城",
+			"zh-cn": "商城"
+		},
+		"path": "/mall",
+		"isShow": true
+	},
+	{
+		"label": {
+			"en-my": "Subscription",
+			"zh-my": "我的订阅",
+			"zh-cn": "我的订阅"
+		},
+		"path": "/subscription",
+		"isShow": true
+	},
+	{
+		"label": {
+			"en-my": "My Wallet",
+			"zh-my": "我的钱包",
+			"zh-cn": "我的钱包"
+		},
+		"path": "/wallet",
+		"isShow": true
+	},
+	{
+		"label": {
+			"en-my": "My Orders",
+			"zh-my": "我的订单",
+			"zh-cn": "我的订单"
+		},
+		"path": "/purchase",
+		"isShow": true
+	},
+	{
+		"label": {
+			"en-my": "Chat",
+			"zh-my": "聊天",
+			"zh-cn": "聊天"
+		},
+		"path": "/chat",
+		"isShow": false
+	},
+	{
+		"label": {
+			"en-my": "My Games",
+			"zh-my": "我的游戏",
+			"zh-cn": "我的游戏"
+		},
+		"path": "/my-games",
+		"isShow": true
+	},
+	{
+		"label": {
+			"en-my": "Ring of Forging",
+			"zh-my": "锻造之环",
+			"zh-cn": "锻造之环"
+		},
+		"path": "/ring-of-forging",
+		"isShow": false
+	},
+	{
+		"label": {
+			"en-my": "One Acre Land",
+			"zh-my": "一亩地",
+			"zh-cn": "一亩地"
+		},
+		"path": "/one-acre-land",
+		"isShow": false
+	},
+	{
+		"label": {
+			"en-my": "News & Events",
+			"zh-my": "新闻与活动",
+			"zh-cn": "新闻与活动"
+		},
+		"path": "/news-events",
+		"isShow": false
+	},
+	{
+		"label": {
+			"en-my": "Account",
+			"zh-my": "我的账户",
+			"zh-cn": "我的账户"
+		},
+		"path": "/account",
+		"isShow": true
+	},
+	{
+		"label": {
+			"en-my": "Settings",
+			"zh-my": "设置",
+			"zh-cn": "设置"
+		},
+		"path": "/settings",
+		"isShow": false
+	}
+]

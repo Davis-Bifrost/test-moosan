@@ -1,0 +1,34 @@
+[
+	{
+		"label": {
+			"en-my": "Membership",
+			"zh-my": "会员",
+			"zh-cn": "会员"
+		},
+		"link": "/membership"
+	},
+	{
+		"label": {
+			"en-my": "Games",
+			"zh-my": "游戏",
+			"zh-cn": "游戏"
+		},
+		"link": "/games"
+	},
+	{
+		"label": {
+			"en-my": "Events",
+			"zh-my": "活动",
+			"zh-cn": "活动"
+		},
+		"link": "/events"
+	},
+	{
+		"label": {
+			"en-my": "Plantation",
+			"zh-my": "庄园",
+			"zh-cn": "庄园"
+		},
+		"link": "/plantation"
+	}
+]

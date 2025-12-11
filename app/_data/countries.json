@@ -1,0 +1,66 @@
+[
+	{
+		"cca2": "CN",
+		"cca3": "CHN",
+		"idd": "86",
+		"name": {
+			"common": "中国大陆",
+			"translation": {
+				"en-my": "China",
+				"zh-cn": "中国大陆",
+				"zh-my": "中国大陆"
+			}
+		},
+		"region": "asia_pacific",
+		"locales": [
+			{
+				"code": "zh-cn",
+				"name": "简体中文"
+			}
+		],
+		"currency": {
+			"code": "CNY",
+			"name": "人民币",
+			"symbol": "¥",
+			"decimalPlaces": 2,
+			"thousandsSeparator": ",",
+			"decimalSeparator": "."
+		},
+		"flag": "🇨🇳",
+		"status": "ACTIVE"
+	},
+	{
+		"cca2": "MY",
+		"cca3": "MYS",
+		"idd": "60",
+		"name": {
+			"common": "Malaysia",
+			"translation": {
+				"en-my": "Malaysia",
+				"zh-cn": "马来西亚",
+				"zh-my": "马来西亚"
+			}
+		},
+		"region": "asia_pacific",
+		"locales": [
+			{
+				"code": "en-my",
+				"name": "English"
+			},
+			{
+				"code": "zh-my",
+				"name": "简体中文"
+			}
+		],
+		"currency": {
+			"code": "MYR",
+			"name": "Malaysian Ringgit",
+			"symbol": "RM",
+			"decimalPlaces": 2,
+			"thousandsSeparator": ",",
+			"decimalSeparator": "."
+		},
+		"flag": "🇲🇾",
+		"status": "ACTIVE"
+	}
+]

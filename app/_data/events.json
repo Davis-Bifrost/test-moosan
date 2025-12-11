@@ -1,0 +1,68 @@
+[
+	{
+		"title": "[King's Kitchen] Christmas Dessert Experience Class",
+		"image_src": "/images/main/events/event-2-bg.webp",
+		"image_alt": "Christmas Dessert Experience Class",
+		"event_translation": {
+			"en-my": {
+				"title": "[King's Kitchen] Christmas Dessert Experience Class",
+				"date": "Sat, 09 Dec",
+				"venue": "Shanghai"
+			},
+			"zh-my": {
+				"title": "【大王厨房】圣诞甜品体验课",
+				"date": "星期六，12月9日",
+				"venue": "中国，上海"
+			},
+			"zh-cn": {
+				"title": "【大王厨房】圣诞甜品体验课",
+				"date": "星期六，12月9日",
+				"venue": "中国，上海"
+			}
+		}
+	},
+	{
+		"title": "[Weekend Event] Fun Durian Carnival",
+		"image_src": "/images/main/events/event-1-bg.webp",
+		"image_alt": "Fun Durian Carnival",
+		"event_translation": {
+			"en-my": {
+				"title": "[Weekend Event] Fun Durian Carnival",
+				"date": "Thu, 16 Nov",
+				"venue": "Raub, Pahang"
+			},
+			"zh-my": {
+				"title": "【周末活动】趣味榴莲嘉年华",
+				"date": "星期四，11月16日",
+				"venue": "马来西亚，彭亨州，劳勿"
+			},
+			"zh-cn": {
+				"title": "【周末活动】趣味榴莲嘉年华",
+				"date": "星期四，11月16日",
+				"venue": "马来西亚，彭亨州，劳勿"
+			}
+		}
+	},
+	{
+		"title": "[Tasting Meeting] Durian Tasting and Exchange Meeting in Shenzhen",
+		"image_src": "/images/main/events/event-3-bg.webp",
+		"image_alt": "Durian Tasting and Exchange Meeting in Shenzhen",
+		"event_translation": {
+			"en-my": {
+				"title": "[Tasting Meeting] Durian Tasting and Exchange Meeting in Shenzhen",
+				"date": "Fri, 28 Jul",
+				"venue": "Shenzhen"
+			},
+			"zh-my": {
+				"title": "【品鉴会】深圳区榴莲品鉴与交流会",
+				"date": "星期五，7月28日",
+				"venue": "中国，深圳"
+			},
+			"zh-cn": {
+				"title": "【品鉴会】深圳区榴莲品鉴与交流会",
+				"date": "星期五，7月28日",
+				"venue": "中国，深圳"
+			}
+		}
+	}
+]

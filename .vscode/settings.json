@@ -1,0 +1,190 @@
+{
+	"editor.formatOnPaste": true,
+	"editor.formatOnSave": true,
+	"editor.defaultFormatter": "esbenp.prettier-vscode",
+	"editor.codeActionsOnSave": {
+		"source.fixAll.eslint": "explicit",
+		"source.fixAll.format": "explicit"
+	},
+	"workbench.tree.enableStickyScroll": true,
+	"eslint.useFlatConfig": true,
+
+	"todo-tree.highlights.defaultHighlight": {
+		"icon": "alert",
+		"type": "text-and-comment",
+		"foreground": "#000000", // black
+		"background": "#FFFFFF", // white
+		"opacity": 50,
+		"iconColour": "#0000FF", // blue
+		"gutterIcon": true
+	},
+	"todo-tree.highlights.customHighlight": {
+		"TODO": {
+			"icon": "checkbox",
+			"foreground": "#000000", // black
+			"background": "#FFEB3B", // yellow
+			"iconColour": "#FFEB3B" // yellow
+		},
+		"NOTE": {
+			"icon": "note",
+			"foreground": "#FFFFFF", // white
+			"background": "#6495ED", // cornflowerblue
+			"iconColour": "#6495ED" // cornflowerblue
+		},
+		"USEFUL": {
+			"icon": "verified",
+			"foreground": "#000000", // black
+			"background": "#66CDAA", // mediumaquamarine
+			"iconColour": "#66CDAA" // mediumaquamarine
+		},
+		"COMMENT": {
+			"icon": "comment",
+			"foreground": "#FFFFFF", // white
+			"background": "#A9A9A9", // gray
+			"iconColour": "#FFFFFF" // white
+		},
+		"LEARN": {
+			"icon": "bookmark",
+			"foreground": "#FFFFFF", // white
+			"background": "#FF69B4", // hotpink
+			"iconColour": "#FF69B4" // hotpink
+		},
+		"FIXME": {
+			"icon": "tools",
+			"foreground": "#FFFFFF",
+			"background": "#FF5252",
+			"iconColour": "#FF5252"
+		},
+		"RECHECK": {
+			"icon": "codescan",
+			"foreground": "#FFFFFF", // white
+			"background": "#D2691E", // chocolate
+			"iconColour": "#D2691E" // chocolate
+		},
+		"INCOMPLETE": {
+			"icon": "alert",
+			"foreground": "#FFFFFF", // white
+			"background": "#BA55D3", // mediumvioletred
+			"iconColour": "#BA55D3" // mediumvioletred
+		},
+		"BUG": {
+			"icon": "bug",
+			"foreground": "#FFFFFF",
+			"background": "#D32F2F",
+			"iconColour": "#D32F2F"
+		},
+		"PERF": {
+			"icon": "dashboard",
+			"foreground": "#000000",
+			"background": "#4CAF50",
+			"iconColour": "#4CAF50"
+		},
+		"SECURITY": {
+			"icon": "shield",
+			"foreground": "#FFFFFF",
+			"background": "#F44336",
+			"iconColour": "#F44336"
+		},
+		"TEST": {
+			"icon": "beaker",
+			"foreground": "#000000",
+			"background": "#03A9F4",
+			"iconColour": "#03A9F4"
+		},
+		"DEBUG": {
+			"icon": "debug",
+			"foreground": "#FFFFFF",
+			"background": "#9C27B0",
+			"iconColour": "#9C27B0"
+		},
+		"DEPRECATED": {
+			"icon": "warning",
+			"foreground": "#FFFFFF",
+			"background": "#795548",
+			"iconColour": "#795548"
+		},
+		// "API": {
+		// 	"icon": "link",
+		// 	"foreground": "#000000",
+		// 	"background": "#00BCD4",
+		// 	"iconColour": "#00BCD4"
+		// },
+		"DOCS": {
+			"icon": "book",
+			"foreground": "#000000",
+			"background": "#4CAF50",
+			"iconColour": "#4CAF50"
+		},
+		"SEE NOTES": {
+			"icon": "note",
+			"foreground": "#FFFFFF", // white
+			"background": "#008080", // teal
+			"iconColour": "#008080" // teal
+		},
+		"[ ]": {
+			"icon": "check",
+			"foreground": "#000000", // black
+			"background": "#FFFFFF", // white
+			"iconColour": "#FFFF00" // yellow
+		},
+		"[x]": {
+			"icon": "check",
+			"foreground": "#FFFFFF", // white
+			"background": "#008000", // green
+			"iconColour": "#008000" // green
+		},
+		"HACK": {
+			"icon": "bug",
+			"foreground": "#000000", // black
+			"background": "#FF8C00", // darkorange
+			"iconColour": "#FF8C00" // darkorange
+		},
+		"IDEAS": {
+			"icon": "lightbulb",
+			"foreground": "#FFFFFF", // white
+			"background": "#1E90FF", // dodgerblue
+			"iconColour": "#1E90FF" // dodgerblue
+		},
+		"REVIEW": {
+			"icon": "eye",
+			"foreground": "#FFFFFF", // white
+			"background": "#DAA520", // goldenrod
+			"iconColour": "#DAA520" // goldenrod
+		}
+	},
+	"todo-tree.general.tags": [
+		"TODO",
+		"FIXME",
+		"BUG",
+		"PERF",
+		"SECURITY",
+		"TEST",
+		"DEBUG",
+		"DEPRECATED",
+		// "API",
+		"DOCS",
+		"NOTE",
+		"USEFUL",
+		"COMMENT",
+		"LEARN",
+		"RECHECK",
+		"INCOMPLETE",
+		"SEE NOTES",
+		"[ ]",
+		"[x]",
+		"HACK",
+		"IDEAS",
+		"REVIEW"
+	],
+	"todo-tree.regex.regex": "(//|#|<!--|;|/\\*|^|^\\s*(-|\\d+.))\\s*($TAGS).*(\\n\\s*//\\s{2,}.*)*",
+	"todo-tree.general.statusBar": "total",
+	"todo-tree.general.showIconsInsteadOfTagsInStatusBar": true,
+	"todo-tree.filtering.excludeGlobs": [
+		"**/node_modules/**",
+		"**/dist/**",
+		"**/build/**",
+		"**/.git/**",
+		"**/.env/**",
+		"todotree.md"
+	]
+}

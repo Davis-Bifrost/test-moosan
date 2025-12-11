@@ -1,0 +1,1386 @@
+{
+	"ChooseCountryRegionPage": {
+		"metadata": {
+			"title": "选择国家或地区 - Moosan",
+			"description": "Select your country or region to view the Moosan website, all in your preferred language."
+		},
+		"title": "选择您的国家或地区",
+		"asia_pacific": "亚太地区"
+	},
+	"MainEventsPage": {
+		"metadata": {
+			"title": "活动 | MOOSAN 榴莲俱乐部",
+			"description": "活动 | MOOSAN 榴莲俱乐部"
+		},
+		"banner_title": "猫大王说：\n事业说明会",
+		"title": "来临的精彩活动",
+		"musang_king_experience_hub": "猫山大王\n体验店",
+		"experience_hub": {
+			"shanghai": {
+				"title": "上海",
+				"venue": "装修中"
+			},
+			"kualalumpur": {
+				"title": "吉隆坡",
+				"venue": "The Vertical Suite II, Tower B\nBangsar South, Petaling Jaya, KL"
+			},
+			"pahang": {
+				"title": "劳勿 - 彭亨州",
+				"venue": "Raub District, Pahang, Malaysia"
+			},
+			"singapore": {
+				"title": "新加坡",
+				"venue": "装修中"
+			}
+		}
+	},
+	"MainGamesPage": {
+		"metadata": {
+			"title": "游戏卡牌 | MOOSAN 榴莲俱乐部",
+			"description": "游戏卡牌 | MOOSAN 榴莲俱乐部"
+		},
+		"character_card": {
+			"title": "角色卡牌",
+			"character": {
+				"charming": "娇美人",
+				"wolverine": "金刚狼",
+				"gourd_doll": "葫芦娃",
+				"ingot_merchant": "元宝商人",
+				"bao_shu_sheng": "包书生",
+				"red_overlord": "赤霸主",
+				"xiao_qing_tou": "小青头",
+				"candy_girl": "糖果妹"
+			}
+		},
+		"props_card": {
+			"title": "道具​卡牌",
+			"props": {
+				"mofazhongzi": "魔法种子",
+				"huoyanbaoshi": "火焰宝石",
+				"duxun": "毒蕈",
+				"fengyurupan": "风雨如磐",
+				"bianhua": "彼岸花"
+			},
+			"obtaining_probability": "获得概率"
+		},
+		"collect_card": {
+			"title": "收集5星角色卡\n超多福利等着您！",
+			"cards": "张卡牌",
+			"rewards": {
+				"3cards": "获得一颗免费猫山王榴莲",
+				"6cards": "获得一份贵重礼品",
+				"12cards": "获得一次跨国寻猫之旅",
+				"24cards": "获得一棵猫山王榴莲圣树"
+			}
+		},
+		"banner": {
+			"top_up": {
+				"title": "通过充值",
+				"description": "获得道具卡"
+			},
+			"order": {
+				"title": "订购榴莲",
+				"description": "扫描榴莲上的二维码​获得角色卡牌"
+			}
+		},
+		"tabs": {
+			"characteristic": {
+				"title": "角色功能",
+				"content": "每个角色分为 5 大系派，分别为 金，木，水，火，土。\n\n金系：精通金属元素，身上闪烁着耀眼的金光。能够操控金属的力量，使其变得坚固无比或灵活如意，同时也可以利用金属的能量攻击敌人。​\n\n火系 ： 掌握火焰元素的强大法师们。他们浑身散发着炽热的能量。擅长操控烈焰和爆炸力量，使敌人瞬间化为灰烬。"
+			},
+			"props_feature": {
+				"title": "道具功能",
+				"content": "在猫山大王俱乐部常见的道具卡牌类型包括：\n\n1. 武器卡牌：使用武器卡牌可以增加攻击力或触发特殊技能。\n\n2. 防具卡牌：使用防具卡牌可以提升防御能力或提供额外的保护效果。\n\n3. 治疗卡牌：使用治疗卡牌可以恢复生命值或治疗队友。\n\n4. 陷阱卡牌：使用陷阱卡牌可以对敌人造成伤害或限制其行动。\n\n5. 增益卡牌：使用增益卡牌可以暂时性地提升角色的能力。\n\n6. 特殊效果卡牌：代表各种能够产生特殊效果或改变游戏规则的道具，如时空传送卷轴、幻象术等。使用特殊效果卡牌可以带来战略上的优势或令对手困惑。"
+			},
+			"game_rules": {
+				"title": "游戏规则",
+				"content": "1. 初始手牌：每位玩家从卡组中抽取12张牌作为初始手牌。\n\n2. 资源或能量：玩家通过特定卡牌或其他方式获取资源或能量，用于支付费用或触发效果。\n\n3. 回合制：轮流执行操作，包括抽牌、使用卡牌、发动技能或攻击等。\n\n4. 行动：使用卡牌、召唤角色、施放魔法、攻击对手等行动，消耗资源或满足条件。\n\n5. 攻击与防御：使用角色或卡牌攻击对手，保护角色或防止受伤害。\n\n6. 特殊效果与规则：通过卡牌、技能或状态触发的特殊效果，如回复生命、抽取额外牌、弃牌等。\n\n7. 胜利条件：将对手生命值降至零或达成特定目标，不同游戏有不同胜利条件。"
+			}
+		},
+		"events": {
+			"event_1": "观看游戏攻略2.0（土系）",
+			"event_2": "【新品推出】\n赶快去兑换礼品！",
+			"event_3": "【开放报名】\n第一季线下卡牌对决！"
+		}
+	},
+	"MainHomePage": {
+		"metadata": {
+			"title": "MOOSAN | 榴莲俱乐部",
+			"description": "MOOSAN | 榴莲俱乐部"
+		},
+		"title": {
+			"first_line": "榴莲之乐尽在",
+			"second_line": "猫山大王俱乐部"
+		},
+		"subtitle": "一个汇聚榴莲爱好者.致力于传递榴莲美味,融合游戏元素,带来与众不同的购买体验。",
+		"platform_features": {
+			"title": "猫山大王俱乐部里有",
+			"item_1": {
+				"title": "猫山王榴莲",
+				"subtitle": "好吃的"
+			},
+			"item_2": {
+				"title": "NFT卡牌",
+				"subtitle": "好玩的"
+			},
+			"item_3": {
+				"title": "众创平台",
+				"subtitle": "豪爽的"
+			},
+			"view_more_button": "前往查看"
+		},
+		"accomplished": {
+			"title": "猫山大王\n俱乐部已完成。",
+			"target_1": {
+				"title": "猫山王榴莲\n售出的吨数"
+			},
+			"target_2": {
+				"title": "跨国际的\n线下活动"
+			},
+			"target_3": {
+				"title": "环球活跃\n的会员"
+			}
+		},
+		"moosan": {
+			"intro_1": {
+				"title": "实现​\n猫山王榴莲自由！",
+				"description": "这里将提供最值得，最优质的猫山王榴莲与您的邂逅！",
+				"button": "立即购买"
+			},
+			"intro_2": {
+				"title": "送您新奇\n游戏卡牌对战！",
+				"description": "俱乐部会员每购买一颗榴莲季将得到专属游戏的NFT卡牌。",
+				"button": "立即加入"
+			},
+			"intro_3": {
+				"title": "无惧展示\n您耀眼的锋芒",
+				"description": "参与我们平台推出的众创计划实践你的财富自由。",
+				"button": "了解更多"
+			}
+		},
+		"membership": {
+			"title": "会员级别模式",
+			"collector": {
+				"title": "俱乐部玩乐会员"
+			},
+			"farm_master": {
+				"title": "俱乐部农场主"
+			},
+			"orchard_master": {
+				"title": "俱乐部果园主"
+			},
+			"manor_lord": {
+				"title": "俱乐部庄园主"
+			},
+			"more_details_link": "更多详情"
+		},
+		"social_game": {
+			"title": "社交 x 游戏",
+			"about_game_button": "了解游戏",
+			"join_game_button": "成为会员"
+		},
+		"membership_packages": {
+			"title": "会员配套",
+			"rmb": "RMB",
+			"month": "月",
+			"highly_recommended": "强烈推荐",
+			"entitled": "即将获得",
+			"items": {
+				"item_1": "{value} 榴莲积分",
+				"item_2": "{value} 贡献值",
+				"item_3": "x{value} 张游戏卡牌 (每月)"
+			},
+			"join_now_button": "立即参与"
+		}
+	},
+	"MainLayout": {
+		"login_link": "登录",
+		"logout_link": "退出登入",
+		"my_account": "我的账号",
+		"contact_us": "联系我们",
+		"community": "官方公众号",
+		"official_agent": "官方小助理"
+	},
+	"MainMembershipPage": {
+		"metadata": {
+			"title": "会员 | MOOSAN 榴莲俱乐部",
+			"description": "会员 | MOOSAN 榴莲俱乐部"
+		},
+		"title": "使用NFT（非同质令牌）技术铸造。通过积极参与俱乐部和完成任务来获得贡献点和提升你的徽章等级。",
+		"badges": {
+			"gardener": "园丁徽章",
+			"consultant": "顾问徽章",
+			"member": "会员徽章",
+			"farmer": "农场主徽章",
+			"garden_owner": "园主徽章",
+			"owner": "庄主徽章"
+		},
+		"benefits": {
+			"transparency": {
+				"title": "更安全",
+				"description": "通过俱乐部的网站正规渠道直接订购，您可以了解到榴莲的产地、种植方法、采摘时间等重要信息，更容易地追溯到产品的来源。"
+			},
+			"quality": {
+				"title": "高质量",
+				"description": "我们遵循相关的食品安全标准和规定，确保产品的新鲜度、卫生条件和质量控制，让您尝到优质猫山王榴莲。"
+			},
+			"affordable": {
+				"title": "更实惠",
+				"description": "绕过中间渠道商，直接从我们原产地购买，获得更加实惠的价格优势，消费者能够以更低的价格购买到产品。"
+			},
+			"exclusivity": {
+				"title": "独家福利",
+				"description": "作为榴莲俱乐部会员，您可以享受独家的会员优惠，专属活动和体验。"
+			}
+		},
+		"growth_journey": {
+			"title": "俱乐部会员成长系统",
+			"journey1": {
+				"title": "充值加入"
+			},
+			"journey2": {
+				"title": "做任务累计贡献值",
+				"description1": "每日打卡",
+				"description2": "上传视频",
+				"description3": "参与会议"
+			},
+			"journey3": {
+				"title": "每月上缴​100贡献值"
+			},
+			"journey4": {
+				"title": "1000贡献值可晋升一级",
+				"description1": "贡献值倍增"
+			},
+			"journey5": {
+				"title": "兑换",
+				"description1": "周边商品",
+				"description2": "公司股权"
+			}
+		},
+		"invitation": {
+			"title": "召集榴莲爱好者！\n齐征服您的味蕾。",
+			"description": "加入会员享受前所未有的榴莲购物体验，累计积分出国体验现场吃榴莲体验。",
+			"button": "注册加入"
+		}
+	},
+	"MainPlantationPage": {
+		"metadata": {
+			"title": "庄园 | MOOSAN 榴莲俱乐部",
+			"description": "庄园 | MOOSAN 榴莲俱乐部"
+		},
+		"title": "欢迎来到\n猫山大王榴莲种植园",
+		"subtitle": {
+			"arces": "英亩",
+			"total_arces": "200",
+			"arces_title": "全马最大的\n榴莲种植园",
+			"description": "专门从事猫山王榴莲的种植，研究和出口冷冻榴莲。通过融入创新和技术，猫山大王榴莲种植园能够进行实时监测，以跟踪猫山王树木的生长情况。"
+		},
+		"gallery": {
+			"title": "每年提供至少\n350吨优质猫山王榴莲",
+			"eco_friendly": {
+				"title": "环保",
+				"description": "致力于使用绿色环保的种植方式不使用任何化学物质，而是采用自然肥料和生物防治的方式注重果园的生态平衡和土壤健康。"
+			},
+			"experience": {
+				"title": "经验",
+				"description": "超过10年经验的顶级研发团队。我们运用 二维码追踪树的状况，以色列高科技排水系统，自动化水肥灌溉系统，和24小时闭路电视监督系统。"
+			},
+			"location": {
+				"title": "地点",
+				"description": "彭亨州被誉为猫山王的原产地 拥有自己的果园是我们优势之一我们的果园也坐落在这片宝地，为我们提供了最佳的生产条件，确保我们的榴莲品质卓越、口感绝佳。"
+			}
+		},
+		"durian_details": {
+			"exterior": {
+				"title": "外观",
+				"description": "“五角星”标志"
+			},
+			"taste": {
+				"title": "口感",
+				"description": "回味甘甜"
+			},
+			"produce": {
+				"title": "出产量",
+				"description": "300吨"
+			},
+			"tree_maturity": {
+				"title": "生长年份",
+				"description": "5 - 7年"
+			}
+		},
+		"durian_sales": {
+			"title": "享受完美新鲜，随时品尝榴莲的美味！我们带给您整颗带壳冷冻榴莲, 让您在任何时候都能品尝到最新鲜、口感独特的榴莲。",
+			"freezing": {
+				"title": "急速液氮冷冻",
+				"description": "自然树熟掉落的猫山王运用液氮技术-196度低温环境急速冷冻，锁住新鲜。"
+			},
+			"quality_control": {
+				"title": "严格品控",
+				"description": "由人工严格格选，从外形到重量，一步一步严选AA果猫山王榴莲。每一颗榴莲外形圆润，色泽金黄，无凹陷，是我我们品牌的首要条件。"
+			},
+			"packaging": {
+				"title": "全真空包装锁鲜",
+				"description": "专业设计用于新鲜和冷冻整个榴莲，榴莲果肉，榴莲肉和榴莲酱。在包装前对水果进行分类有助于保存榴莲并保持其长久和新鲜。每小时可生产350-400个榴莲全粒真空包装。"
+			}
+		},
+		"food_certification": "食品认证规格和执照"
+	},
+	"PrivacyPolicyPage": {
+		"metadata": {
+			"title": "隐私策略 | MOOSAN 榴莲俱乐部",
+			"description": "隐私策略 | MOOSAN 榴莲俱乐部"
+		},
+		"content": {
+			"section1": {
+				"title": "隐私策略",
+				"p1": "本隐私政策提供了我们与 MOOSAN DURIAN CLUB（“MOOSAN DURIAN CLUB、我们或我们的”）在您与我们在线或离线沟通时可能从您那里获得的“个人信息”或“个人身份信息”（在本隐私政策中互换使用）相关的政策和做法。术语“个人信息”是指与个人相关的信息，例如姓名、实际地址、出生日期、电话号码、电子邮件或其他允许联系特定人员的标识符，以及以个人身份形式维护的其他数据。",
+				"p2": "我们重视您的权利，并尊重您对隐私的担忧。请阅读以下内容，了解我们可能收集的客户信息类型、我们可能使用和共享这些信息的方式以及我们为保护您的隐私和个人信息而采取的措施。您使用本网站即表示您接受本隐私政策并同意下述做法。请注意，本隐私政策不涵盖您在其他网站上提交的信息，即使本网站上有指向此类外部网站的链接，有从外部网站到本网站的链接，或者我们在这些其他网站上与您通信。您提交给任何其他网站的信息受这些网站的隐私政策的约束。"
+			},
+			"section2": {
+				"title": "我们收集的信息",
+				"p1": "我们可能会在我们的网站上或线下活动中获取有关您的个人信息。当您在我们的网站上创建帐户或进行购买、订阅我们的电子通讯、参加我们的线下活动或联系我们寻求客户服务时，您可以选择提供个人信息。您可能提供给我们的信息类型包括：",
+				"li1": {
+					"li1_1": "出生日期和性别",
+					"li1_2": "用户名和密码",
+					"li1_3": "联系信息（例如，邮政地址、电话号码、手机号码、电子邮件地址）",
+					"li1_4": "付款信息",
+					"li1_5": "您可能提供给我们的内容（例如，照片、视频、评论、评论和回复）"
+				},
+				"p2": "此外，当您使用我们的网站时，我们可能会通过自动方式收集有关您在我们网站上的活动的某些信息，例如 cookie、IP 地址、浏览历史记录和服务历史记录。",
+				"p3": "如果您未满 13 岁，您可以查看我们的网站，但不得提供个人信息或进行购买。我们不会故意收集 13 岁以下儿童的任何个人信息。"
+			},
+			"section3": {
+				"title": "我们如何使用这些信息",
+				"p1": "我们可能会使用我们收集的个人信息为您提供产品、信息和服务;处理付款并访问您的购买历史记录;就您的购买与您联系;出于账户管理和促销目的与您沟通;以及与您在我们网站上的购买和活动相关的其他事项。我们还可能与第三方广告代理商（包括与我们无关的公司）签订合同，根据我们从您那里收集的个人信息向您发送有关我们产品的信息和宣传材料。我们还可能使用您的个人信息来开展、评估和改进我们的业务运营，包括：对我们的产品和客户进行数据分析、检测和防止欺诈、维护业务系统和记录、管理我们的电子通讯流通系统，以及遵守适用的法律和政策。我们还可能以其他方式使用信息，为此，我们将在收集信息时向您提供具体通知。"
+			},
+			"section4": {
+				"title": "我们如何共享信息",
+				"p1": "我们可能会与我们的关联公司及其子公司和关联公司共享您的个人信息，用于技术支持和其他业务合作。我们可能会与第三方服务提供商共享信息，这些提供商根据我们的指示代表我们提供服务，例如履行订单、递送包裹、发送邮政邮件或电子邮件、分析客户数据、提供营销帮助、处理信用卡付款、调查欺诈活动、进行客户调查和提供客户服务。我们不会授权这些第三方公司使用或披露信息，除非代表我们提供服务或遵守法律要求所必需。我们可能会与购买我们部分或全部资产或股份的另一家公司共享您的个人信息，该公司可能会出于与本政策中描述的目的类似的目的使用和披露个人信息。我们还可能与潜在的业务合作伙伴共享和披露您的信息，以评估潜在的商业交易，例如合并或合资企业。",
+				"p2": "此外，我们可能会与广告主和营销合作伙伴共享有关我们客户的去标识化汇总信息（即与您的身份没有直接关系的信息），以便深入了解市场并改善我们的业务绩效。我们还可能与第三方公司签订合同，通过 cookie 等技术收集有关您使用我们网站和其他网站的信息，以便我们可以根据您的互联网活动历史记录提供与您的需求和兴趣更相关的广告。这些广告可能会出现在我们的网站上，也可能出现在其他网站上。",
+				"p3": "当法律要求时，或者当我们认为有必要披露以防止人身伤害或经济损失或协助调查任何可疑或实际的非法活动时，我们可能会向执法部门或其他政府机构披露您的个人信息。",
+				"p4": "我们将始终采取措施，确保所有第三方使用的您的任何信息都根据本政策和适用法律得到适当保护。未经您的同意，我们不会在本协议所述范围之外以其他方式共享、出售或分发您提供给我们的任何信息。"
+			},
+			"section5": {
+				"title": "数据传输",
+				"p1": "我们可能会将我们收集的个人信息传输给位于最初收集信息的国家/地区以外的国家/地区的实体，这些实体代表我们管理和/或操作某些功能或服务，例如技术支持、营销协助、数据分析和业务管理。这些国家/地区的数据保护法可能与您的居住国家/地区不同，但我们在传输、保留和处理本政策中所述的信息时始终采取合理措施保护个人信息。如果我们认为个人信息不会得到合理保护，我们将拒绝传输个人信息。"
+			},
+			"section6": {
+				"title": "我们如何保护您的信息",
+				"p1": "我们采取适当和必要的技术和管理措施来保护您的个人信息免受任何非法或未经授权的访问、披露、盗用、更改或丢失。但是，通过互联网传输信息并不完全安全，我们无法保证您传输到我们网站的数据的安全性。您个人信息的任何传输均由您自行承担风险。"
+			},
+			"section7": {
+				"title": "您的权利和选择",
+				"p1": "在提供您的信息和选择我们与您沟通的方式时，您有以下权利和选择：",
+				"p2": "更新或更正您的个人信息：您可以通过登录您的在线账户并访问“我的账户”页面来查看和更新您提供给我们的信息",
+				"p3": "撤回同意和删除您的个人信息：您可以随时通过登录您的帐户并访问我们网站上的“我的帐户”页面来删除您的信息并撤回您的同意。您也可以通过联系我们来执行相同的操作。"
+			},
+			"section8": {
+				"title": "跟踪技术",
+				"p1": "我们的网站采用了响应您计算机的“请勿跟踪”信号的技术;如果您在浏览器上打开“请勿跟踪”选项，我们的网站将接受此类请求。",
+				"p2": "当您使用我们的网站或服务时，在我们的网站上提供内容或服务的第三方可能会收集有关您在一段时间内和跨不同网站的浏览模式或其他在线活动的个人信息。这些第三方不会因响应来自您 Web 浏览器的“请勿跟踪”信号而改变其跟踪做法，我们也不会要求这些第三方遵守“请勿跟踪”信号。"
+			},
+			"section9": {
+				"title": "联系我们",
+				"p1": "如果您对我们的隐私或安全实践有任何疑问，或者您想请求访问或更正您的个人信息，您可以通过以下方式联系我们：",
+				"p2": "Moosan Durian Club (吉隆坡总部) \nLevel 14-01-02-03, Vertical Business Suite II, Tower B, \nBangsar South, 59200 Kuala Lumpur, Malaysia. \n+603 9058 5699",
+				"p3": "您访问或更正个人信息的权利受适用的法律限制的约束。在授予访问权限或进行更正之前，我们可能会采取合理步骤来验证您的身份。",
+				"p4": "如果我们需要或被要求就涉及您个人信息的任何事件与您联系，我们可能会通过电子邮件、电话或邮件与您联系。"
+			},
+			"section10": {
+				"title": "本政策的变更",
+				"p1": "我们可能会定期修改本政策，恕不另行通知。您应该定期查看我们的隐私政策，以便及时了解我们当前的做法和我们政策的任何变更。我们将在每份保单的末尾注明最新版本的生效日期。",
+				"p2": "“Cookie”是我们存储在您计算机上的少量信息。除非您在向我们披露您的详细信息时表示反对，否则当您登录网站时，我们的系统将向您的计算机发出 cookie。Cookie 使您在将来访问时更容易登录和使用网站。它们还允许我们监控网站流量并为您个性化网站内容。您可以通过激活浏览器上的设置将计算机设置为拒绝 cookie，但在这种情况下，您可能无法使用我们网站上的某些功能。请参阅 Internet 浏览器的“帮助”文件，了解如何阻止所有 Cookie 或在存储 Cookie 之前收到警告。"
+			}
+		}
+	},
+	"TermsOfServicePage": {
+		"metadata": {
+			"title": "使用条款 | MOOSAN 榴莲俱乐部",
+			"description": "使用条款 | MOOSAN 榴莲俱乐部"
+		},
+		"content": {
+			"section1": {
+				"title": "使用条款",
+				"p1": "欢迎来到 MOOSAN DURIAN CLUB 网站。这些是 MOOSAN DURIAN CLUB 在网站上提供的条款和条件，并受以下条款和条件的约束。我们的隐私政策也可以在网站上找到，其中解释了有关通过网站收集的信息的政策。访问或使用本网站，即表示您承认您已阅读、理解并同意受这些条款和条件的约束。请查看管理本网站的隐私政策。"
+			},
+			"section2": {
+				"title": "产品与服务用途",
+				"p1": "网站上提供的产品和服务（包括提供的任何样品）仅供个人使用。您不得出售或转售您从我们这里购买或接收的任何产品、服务或样品。如果注册会员不遵守或以任何方式违反条款和条件，我们保留在通知或不通知的情况下取消帐户的权利。"
+			},
+			"section3": {
+				"title": "知识产权",
+				"p1": "网站上提供的所有信息和内容，包括但不限于其“外观和感觉”商标、标志、服务标志、文本、图形、标志、按钮图标、图像、音频剪辑、数据汇编和软件，以及它们的汇编和组织（统称为“内容”）是 MOOSAN DURIAN CLUB 我们的附属公司、合作伙伴或许可方的财产，并受马来西亚和国际法律保护。"
+			},
+			"section4": {
+				"title": "评论提交政策",
+				"p1": "MOOSAN DURIAN CLUB 鼓励会员在网站上发表评论。您必须是注册会员才能在网站上提交用户评论。用户评论受以下约束：必须尊重他人并关注相关产品。请勿提交任何非法、威胁、辱骂、骚扰、淫秽、诽谤、任何违反法律或侵犯他人权利的材料。不允许在多个地方重复发布帖子。"
+			},
+			"section5": {
+				"title": "您的帐户",
+				"p1": "如果您年满 13 岁，您可以选择在我们的网站上注册。如果您未满 13 岁，请勿注册。当您有资格成为会员时，您有责任对您的帐户、用户名、密码保密。您有责任保持此类信息的完整和最新性。如果您代表他人访问本网站，则表示您有权使该人作为委托人遵守所有条款和条件。."
+			},
+			"section6": {
+				"title": "第三方链接",
+				"p1": "对于任何站外页面或链接到本网站或从本网站链接的任何其他网站的内容，我们概不负责。本网站上出现的链接仅为方便起见，并未得到我们、我们的关联公司或所引用内容、产品、服务或供应商的合作伙伴的认可。链接或浏览任何站外页面或其他网站的风险由您自行承担。我们绝不负责检查或评估，也不保证站外页面或链接到本网站或从本网站链接的任何其他网站所提供的产品，也不对此类页面和网站的行为、内容、产品或服务承担任何责任或义务，包括但不限于其隐私政策和条款和条件。您应该仔细查看您访问的所有站外页面和其他网站的条款和条件以及隐私政策。"
+			},
+			"section7": {
+				"title": " 版权投诉",
+				"p1": "MOOSAN DURIAN CLUB 尊重他人的知识产权。如果您认为本网站上的任何作品被复制构成版权侵权，请通过电子邮件联系客户服务通知我们：marketing.info@thegreenvalley.com.my。请附上声称被侵权的内容，并附上您的声明，说明您的通知中的信息是准确的。"
+			}
+		}
+	},
+	"----------------------------------------------------------------------------------------------------": "----------",
+	"AccountPage": {
+		"metadata": {
+			"title": "我的账户 | MOOSAN 榴莲俱乐部",
+			"description": "我的账户 | MOOSAN 榴莲俱乐部"
+		},
+		"title": "我的账户",
+		"subtitle": "管理您的个人资料以管制和确保您的帐户安全",
+		"personal_info": {
+			"title": "个人信息",
+			"description": "请提供个人信息和联系方式，以便我们更好地为您服务",
+			"subtitle": "个人信息",
+			"edit_button": "编辑",
+			"cancel_button": "取消",
+			"save_button": "保存",
+			"select_image_button": "选择图片",
+			"file_size": {
+				"title": "文件大小",
+				"description": "最大1 MB"
+			},
+			"file_extension": {
+				"title": "文件扩展",
+				"description": ".JPEG, .PNG"
+			},
+			"username": {
+				"label": "用户名"
+			},
+			"phone_number": {
+				"label": "手机号码"
+			},
+			"country": {
+				"label": "国家/地区"
+			},
+			"nickname": {
+				"label": "用户昵称",
+				"placeholder": "请填写用户昵称",
+				"validate": {
+					"required": "用户昵称不能为空",
+					"not_provided": "未提供"
+				}
+			},
+			"fullname": {
+				"label": "Full Name",
+				"placeholder": "Enter your full name",
+				"validate": {
+					"required": "Full Name is required",
+					"not_provided": "Not provided"
+				}
+			},
+			"email_address": {
+				"label": "电子邮箱",
+				"placeholder": "请填写电子邮箱",
+				"validate": {
+					"invalid_format": "电子邮箱格式不正确",
+					"required": "电子邮箱不能为空",
+					"not_provided": "未提供"
+				}
+			},
+			"gender": {
+				"label": "性别",
+				"placeholder": "请选择性别",
+				"validate": {
+					"required": "性别不能为空",
+					"not_provided": "未提供"
+				}
+			},
+			"date_of_birth": {
+				"label": "出生日期",
+				"placeholder": "请选择出生日期",
+				"validate": {
+					"required": "出生日期不能为空",
+					"not_provided": "未提供"
+				}
+			}
+		},
+		"login_security": {
+			"title": "登录与安全",
+			"description": "修改密码并保障您的账户安全",
+			"subtitle": "登录与安全",
+			"update_button": "更新",
+			"cancel_button": "取消",
+			"password": {
+				"title": "登入",
+				"subtitle": "重置密码",
+				"current_password": {
+					"label": "当前密码",
+					"validate": {
+						"required": "当前密码不能为空"
+					}
+				},
+				"new_password": {
+					"label": "新密码",
+					"validate": {
+						"min_length": "新密码必须至少包含8个字符",
+						"lowercase": "新密码必须包含至少1个小写字母",
+						"uppercase": "新密码必须包含至少1个大写字母",
+						"number": "新密码必须包含至少1个数字",
+						"required": "新密码不能为空"
+					},
+					"validation_hint": "密码必须至少包含8个字符，包含至少1个小写字母，1个大写字母和1个数字。"
+				},
+				"confirm_password": {
+					"label": "确认密码",
+					"validate": {
+						"required": "确认密码不能为空",
+						"not_match": "新密码和确认密码不匹配"
+					}
+				},
+				"update_password_button": "更新密码",
+				"reset_password_success_message": "密码重置成功"
+			},
+			"pin": {
+				"title": "PIN",
+				"subtitle": "设置您的6位数PIN码",
+				"setup_button": "设置",
+				"update_button": "更新",
+				"close_button": "关闭",
+				"change_pin": {
+					"title": "更改6位数PIN码",
+					"subtitle": "输入6位数PIN码以便确认您的身份",
+					"label": "PIN码",
+					"validate": {
+						"length": "PIN码必须至少包含6个数字",
+						"number": "PIN码必须包含数字",
+						"required": "新PIN码不能为空"
+					}
+				},
+				"new_pin": {
+					"title": "输入新6位数PIN码",
+					"label": "设置新PIN码",
+					"validate": {
+						"length": "PIN码必须至少包含6个数字",
+						"number": "PIN码必须包含数字",
+						"required": "新PIN码不能为空"
+					}
+				},
+				"confirm_pin": {
+					"label": "确认PIN码",
+					"validate": {
+						"not_match": "新PIN码和确认PIN码不匹配"
+					}
+				},
+				"submit_button": "提交",
+				"setup_pin_success": "您的6位数PIN码设置成功"
+			}
+		},
+		"payment_methods": {
+			"title": "支付方式",
+			"description": "管理您的支付方式",
+			"subtitle": "支付方式"
+		},
+		"address": {
+			"response": {
+				"ADDRESS_NOT_FOUND": "没有地址记录，请添加新地址。"
+			},
+			"title": "地址",
+			"description": "管理您的邮寄地址",
+			"subtitle": "我的地址",
+			"add_new_address_button": "添加新地址",
+			"edit_button": "编辑",
+			"default_address_label": "预设地址",
+			"manage_address": {
+				"new_address": "新地址",
+				"edit_address": "编辑地址",
+				"submit_button": "提交",
+				"cancel_button": "取消",
+				"confirm_button": "确认"
+			},
+			"full_name": {
+				"label": "姓名",
+				"placeholder": "姓名",
+				"validate": {
+					"required": "姓名不能为空"
+				}
+			},
+			"cca2": {
+				"label": "电话区号",
+				"placeholder": "电话区号",
+				"validate": {
+					"required": "电话区号不能为空"
+				}
+			},
+			"phone_number": {
+				"label": "电话号码",
+				"placeholder": "电话号码",
+				"validate": {
+					"required": "电话号码不能为空"
+				}
+			},
+			"address_line_1": {
+				"label": "地址1",
+				"placeholder": "地址1",
+				"validate": {
+					"required": "地址1不能为空"
+				}
+			},
+			"address_line_2": {
+				"label": "地址2",
+				"placeholder": "地址2",
+				"validate": {
+					"required": "地址2不能为空"
+				}
+			},
+			"city": {
+				"label": "城市",
+				"placeholder": "城市",
+				"validate": {
+					"required": "城市不能为空"
+				}
+			},
+			"state": {
+				"label": "州",
+				"placeholder": "州",
+				"validate": {
+					"required": "州不能为空"
+				}
+			},
+			"postal_code": {
+				"label": "邮政编码",
+				"placeholder": "邮政编码",
+				"validate": {
+					"required": "邮政编码不能为空"
+				}
+			},
+			"country": {
+				"label": "Country",
+				"placeholder": "Country"
+			},
+			"default_address": {
+				"label": "设为预设地址"
+			}
+		}
+	},
+	"AuthenticationPage": {
+		"auth": {
+			"title": "加入MOOSAN\n榴莲俱乐部！\n成为您的一席霸主！",
+			"legacy_link": "受reCAPTCHA保护并遵守<link_pp>MOOSAN 隐私政策</link_pp>和<link_ts>服务条款</link_ts>。",
+			"get_help_link": "遇上麻烦吗？<link>寻求帮助</link>"
+		},
+		"login": {
+			"metadata": {
+				"title": "会员登入 | MOOSAN 榴莲俱乐部",
+				"description": "MOOSAN 榴莲俱乐部"
+			},
+			"title": "登入账户",
+			"signup_link": "还未注册 <link>立即创建账号!</link>",
+			"wechat_button": "微信登入",
+			"or_label": "或者",
+			"button": "登入",
+			"forgot_password_link": "忘记密码？"
+		},
+		"signup": {
+			"metadata": {
+				"title": "会员注册 | MOOSAN 榴莲俱乐部",
+				"description": "MOOSAN 榴莲俱乐部"
+			},
+			"title": "会员注册",
+			"login_link": "已有账号？<link>登入</link>",
+			"wechat_button": "微信注册",
+			"or_label": "或者",
+			"verification_code_button": "获取验证码",
+			"verification_code_sent": "验证码已发送到您的设备",
+			"button": "点击注册"
+		},
+		"forgot_password": {
+			"metadata": {
+				"title": "忘记密码 | MOOSAN 榴莲俱乐部",
+				"description": "MOOSAN 榴莲俱乐部"
+			},
+			"title": "忘记密码",
+			"description": "请输入您的手机号码，我们将发送验证码到您的手机。",
+			"button": "下一步",
+			"just_remembered_link": "我想起来了！<link>返回登入</link>",
+			"create_new_password": {
+				"title": "创建新密码",
+				"button": "重置密码"
+			},
+			"password": {
+				"new_password": {
+					"label": "新密码",
+					"validate": {
+						"min_length": "新密码必须至少包含8个字符",
+						"lowercase": "新密码必须包含至少1个小写字母",
+						"uppercase": "新密码必须包含至少1个大写字母",
+						"number": "新密码必须包含至少1个数字",
+						"required": "新密码不能为空"
+					},
+					"validation_hint": "密码必须至少包含8个字符，包含至少1个小写字母，1个大写字母和1个数字。"
+				},
+				"confirm_password": {
+					"label": "确认新密码",
+					"validate": {
+						"required": "确认新密码不能为空",
+						"not_match": "新密码和确认新密码不匹配"
+					}
+				},
+				"update_password_button": "更新密码",
+				"reset_password_success_message": "密码重置成功"
+			}
+		},
+		"logout": {
+			"title": "退出登入"
+		},
+		"name": {
+			"label": "用户名字",
+			"placeholder": "请填写用户名字",
+			"validate": {
+				"required": "用户名字不能为空"
+			}
+		},
+		"dial_code": {
+			"label": "国家/地区",
+			"placeholder": "请选择国家/地区",
+			"validate": {
+				"required": "国家/地区不能为空"
+			}
+		},
+		"phone_number": {
+			"label": "手机号码",
+			"placeholder": "请填写手机号码",
+			"validate": {
+				"required": "手机号码不能为空"
+			}
+		},
+		"password": {
+			"label": "密码",
+			"placeholder": "请填写密码",
+			"validate": {
+				"min_length": "密码必须至少包含8个字符",
+				"lowercase": "密码必须包含至少1个小写字母",
+				"uppercase": "密码必须包含至少1个大写字母",
+				"number": "密码必须包含至少1个数字",
+				"required": "密码不能为空"
+			},
+			"validation_hint": "密码必须至少包含8个字符，包含至少1个小写字母，1个大写字母和1个数字。"
+		},
+		"referral_code": {
+			"label": "推荐码",
+			"validate": {
+				"required": "推荐码不能为空"
+			}
+		},
+		"verification_code": {
+			"label": "验证码",
+			"validate": {
+				"required": "验证码不能为空"
+			}
+		},
+		"terms_and_conditions": {
+			"label": "注册即表示您同意我们的<link1>条款和条件</link1>和<link2>隐私政策</link2>。",
+			"validate": {
+				"required": "请阅读并同意我们的条款和条件和隐私政策。"
+			}
+		}
+	},
+	"DashboardPage": {
+		"metadata": {
+			"title": "用户仪表板",
+			"description": "用户仪表板"
+		},
+		"welcome_title": "欢迎来到MOOSAN。",
+		"welcome_back_title": "您好{name}，欢迎回来！",
+		"game_card": {
+			"title": "游戏卡牌",
+			"view_all_link": "查看全部"
+		},
+		"missions_title": "任务",
+		"promotions_title": "促销",
+		"profile": {
+			"member_level": "会员等级",
+			"points": "积分",
+			"contribution_points": "贡献值",
+			"cat_stone": "猫石",
+			"link": "个人资料"
+		},
+		"invitation": {
+			"title": "邀请好友加入MOOSAN",
+			"copy_link_button": "复制邀请链接",
+			"copied": "已复制",
+			"download_qr_button": "下载邀请二维码"
+		},
+		"navigation_bar": {
+			"help_center": {
+				"title": "帮助中心",
+				"description": "有任何问题关于Moosan？请联系我们。",
+				"link": "点击进入"
+			}
+		}
+	},
+	"MallPage": {
+		"metadata": {
+			"title": "商城 | MOOSAN Durian Club",
+			"description": "商城 | MOOSAN Durian Club"
+		},
+		"title": "选择你想购买的商品。",
+		"cart": {
+			"metadata": {
+				"title": "购物车 | MOOSAN Durian Club",
+				"description": "购物车 | MOOSAN Durian Club"
+			},
+			"title": "Confirm the products you would like to checkout.",
+			"cart_label_Quantity": "数量",
+			"cart_label_Recently": "最近添加的商品",
+			"cart_label_shoppingCart": "购物车",
+			"cart_label_2": "会员：",
+			"cart_label_3": "非会员：",
+			"cart_label_4": "MOOSAN Club 会员购买任何商品均可享受特价。",
+			"cart_label_5": "节省",
+			"cart_label_Delete_Item": "删除商品",
+			"cart_label_Delete_single": "您要删除该商品吗？",
+			"cart_label_Delete_multiple": "您要删除这{value}个商品吗?",
+			"cart_label_Select_All": "选择全部",
+			"cart_button_View_Cart": "查看我的购物车",
+			"cart_button_Delete": "删除",
+			"cart_button_Cancle": "取消"
+		},
+		"product": {
+			"metadata": {
+				"title": "商品 | MOOSAN Durian Club",
+				"description": "商品 | MOOSAN Durian Club"
+			},
+			"moonsan_member": "MOOSAN 会员",
+			"non_member": "非会员",
+			"product_label_variation": "种类",
+			"product_label_Free_gift": "*免费礼品仅适用于会员",
+			"product_label_Brand": "品牌",
+			"product_label_Origin": "产地",
+			"product_label_Desc": "描述",
+			"product_Moosan_memebers_pay": "MOOSAN会员支付",
+			"product_not_Moosan_memebers_pay": "非会员价",
+			"product_add_to_cart_button": "加入购物车",
+			"price_save": "节省",
+			"button_Join": "加入",
+			"add_to_car_message": "商品已添加到您的购物车"
+		},
+		"checkout": {
+			"metadata": {
+				"title": "结账 | MOOSAN Durian Club",
+				"description": "结账 | MOOSAN Durian Club"
+			},
+			"title": "Place Order",
+			"checkout_title_Delivery_Address": "收货地址",
+			"checkout_label_Change": "更改",
+			"checkout_title_Products_Ordered": "已下单商品",
+			"checkout_label_Unit_Price": "单价",
+			"checkout_label_Quantity": "数量",
+			"checkout_label_Item_Subtotal": "总计",
+			"checkout_label_5": "单价",
+			"checkout_label_Total": "总额：",
+			"checkout_label_Moosan_member_pay": "成为Moosan会员只需支付:",
+			"checkout_label_Shipping_Option": "运输选项：",
+			"no_shipping_options_available": "暂时没有可用的运输选项",
+			"checkout_label_Payment_Method": "支付方式：",
+			"no_payment_methods_available": "暂时没有可用的付款方式",
+			"checkout_label_Merchandise_Subtotal": "商品小计：",
+			"checkout_label_Shipping_Total": "运输总计：",
+			"checkout_label_Total_Payment": "付款总额：",
+			"checkout_label_Total_Moosan_Point": "MOOSAN points 兑换 :",
+			"checkout_label_Tax": "税 :",
+			"checkout_label_Moonsan_Point_value": "MOOSAN {value} 积分",
+			"checkout_label_items": "商品",
+			"checkout_delivery_label": "标准运送",
+			"checkout_label_receive_by": "接收日期",
+			"checkout_payment_Online_Banking": "线上转账",
+			"checkout_payment_Moonsan_Point": "MOOSAN积分",
+			"checkout_payment_Card": "信用卡/借记卡",
+			"checkout_payment_Select": "选择付款账户",
+			"checkout_payment_New_Card": "使用新卡支付",
+			"checkout_button_Join": "加入",
+			"checkout_button_checkout": "立即结账",
+			"checkout_button_Place_Order": "下订单"
+		},
+		"response": {
+			"switch_to_registered_country_region": "请切换到您注册的国家/地区。",
+			"empty_item": "无商品",
+			"refresh_required_checkout": "您的购物车已更新。请刷新并重试。",
+			"select_payment_method": "请选择付款方式",
+			"select_address": "请选择地址",
+			"close_button": "关闭",
+			"refresh_button": "刷新"
+		},
+		"server_error": "INTERNAL SERVER ERROR"
+	},
+	"PurchasePage": {
+		"metadata": {
+			"title": "MOOSAN | 榴莲俱乐部",
+			"description": "MOOSAN | 榴莲俱乐部"
+		},
+		"error": {
+			"no_order_records": "尚未有订单",
+			"content_error": "内容错误"
+		},
+		"order_id": "订单编号",
+		"varation_label": "规格",
+		"order_total": "订单总额",
+		"pay_order_button": "付款",
+		"order_received_button": "完成订单",
+		"request_return_refund_button": "申请退货/退款",
+		"cancel_order_button": "取消订单",
+		"purchase_status_types": {
+			"ORDER_TO_PAY": "待付款",
+			"ORDER_TO_SHIP": "待发货",
+			"ORDER_OUT_FOR_DELIVERY": "待收货",
+			"ORDER_DELIVERED": "已签收",
+			"ORDER_COMPLETED": "已完成",
+			"ORDER_CANCELLED": "已取消",
+			"ORDER_REFUND_REQUESTED": "退款中",
+			"ORDER_REFUNDED": "退款已完成",
+			"ORDER_REFUND_REQUEST_CANCELLED": "申请已取消",
+			"ORDER_RETURN_REQUESTED": "退货中",
+			"ORDER_RETURNED": "退货已完成",
+			"ORDER_RETURN_REQUEST_CANCELLED": "申请已取消",
+			"order_unknown": "未知状态"
+		},
+		"purchase_status_steps": {
+			"ORDER_PLACED": "订单已生成",
+			"ORDER_PAID": "订单已付款",
+			"ORDER_SHIPPED_OUT": "订单已发货",
+			"ORDER_RECEIVED": "订单已接收",
+			"ORDER_DELIVERED": "订单已送达",
+			"ORDER_COMPLETED": "订单已完成"
+		},
+		"delivery_address": "收件地址",
+		"merchandise_subtotal": "商品小计",
+		"shipping_fee": "运费",
+		"moosan_points": "MOOSAN积分",
+		"payment_method": "付款方式",
+		"payment_method_label_moosan": "Moosan 支付",
+		"payment_method_label_QR": "扫码支付",
+		"cancellation_label_completed": "取消已完成",
+		"cancellation_label_time": "在 {time}",
+		"order_cancel_modal": {
+			"title": "取消订单",
+			"content": "您确实要取消此订单吗？",
+			"confirm_button": "确认",
+			"cancel_button": "取消"
+		},
+		"order_received_modal": {
+			"content": "在确认收货之前，请检查您收到的所有物品是否完好（无需退货/退款）。一旦您确认，订单就完成了。",
+			"confirm_button": "确认",
+			"cancel_button": "取消"
+		},
+		"order_return_refund_modal": {
+			"title": "退货/退款",
+			"issue_received_items": {
+				"title": "我已经收到所有商品，但有问题",
+				"description": "我收到的商品存在缺失、损坏或错误等问题。"
+			},
+			"issue_missing_items": {
+				"title": "我没有收到部分/所有商品",
+				"description": "缺失包裹/数量/商品等。"
+			}
+		},
+		"request_return_refund": {
+			"title": "我们可以如何帮忙？",
+			"content": "你想要退货/退款什么?",
+			"change_button": "更换",
+			"reminder": "如果您有多个产品需要更换，请在单个请求中提交所有产品",
+			"affected_quantity": "影响的数量：",
+			"select_all_button": "选择全部",
+			"confirm_button": "确认",
+			"edit_button": "编辑",
+			"submit_button": "提交",
+			"loading": "处理中"
+		},
+		"return_refund_reason": {
+			"title": "你为什么要退货/退款?",
+			"reason": "原因",
+			"description": "描述",
+			"missing": "订单缺少部分商品",
+			"wrong": "商品错误（例如错误的尺码或包装）",
+			"damage": "商品损坏",
+			"defective": "过期或变质商品",
+			"return_sealed": "商品未开封且保持原始状态",
+			"parcel_not_delivered": "包裹未送到",
+			"empty_parcel": "空包裹",
+			"reason_placeholder": "选择一个原因",
+			"description_placeholder": "如有必要，请添加额外细节"
+		},
+		"return_refund_details": {
+			"title": "退款详情",
+			"item_subtotal": "商品总额",
+			"shipping_total": "运费总额",
+			"order_total": "订单总额",
+			"actual_refund_amount": "实际退款金额",
+			"refund_method": "退款方式",
+			"coins_refundable": "可退还的金币",
+			"redeemed": "兑换了",
+			"coins": "金币",
+			"order_id": "订单编号",
+			"view_more_details": "查看更多详情",
+			"view_less_details": "查看更少详情",
+			"reason": "原因",
+			"received_issue_reasons": {
+				"missing_parts": "订单缺少部分商品",
+				"wrong_item": "商品错误（例如错误的尺码或包装)",
+				"damaged_item": "商品损坏",
+				"defective_product": "过期或变质商品",
+				"return_sealed": "商品未开封且保持原始状态"
+			},
+			"not_received_reasons": {
+				"parcel_not_delivered": "包裹未送到",
+				"missing_parts": "订单缺少部分商品",
+				"empty_parcel": "空包裹"
+			}
+		},
+		"proof": {
+			"title": "证据",
+			"images": "图片"
+		},
+		"return_status_types": {
+			"PENDING": "待处理",
+			"IN_REVIEW": "已审核",
+			"APPROVED": "已批准",
+			"REJECTED": "已拒绝",
+			"RETURN_RECEIVED": "退货已收到",
+			"RETURN_CANCELLED": "退货已取消",
+			"ITEM_VALIDATED": "商品已验证",
+			"REFUNDED": "退款已发起",
+			"COMPLETED": "退款已完成"
+		},
+		"return_status_steps": {
+			"IN_REVIEW": "已审核",
+			"APPROVED": "已批准",
+			"RETURN_RECEIVED": "退货已收到",
+			"ITEM_VALIDATED": "商品已验证",
+			"COMPLETED": "退款已完成"
+		},
+		"refund_status_types": {
+			"PENDING": "待处理",
+			"REFUND_REQUESTED": "请求退款",
+			"REFUND_APPROVED": "退款已批准",
+			"REFUND_REJECTED": "退款已拒绝",
+			"REFUND_INITIATED": "退款已发起",
+			"REFUND_COMPLETED": "退款已完成",
+			"CANCELLED": "已取消"
+		},
+		"refund_status_steps": {
+			"REFUND_REQUESTED": "请求退款",
+			"REFUND_APPROVED": "退款已批准",
+			"REFUND_COMPLETED": "退款已完成"
+		}
+	},
+	"SubscriptionPage": {
+		"metadata": {
+			"title": "订阅 | MOOSAN 榴莲俱乐部",
+			"description": "订阅 | MOOSAN 榴莲俱乐部"
+		},
+		"response": {
+			"plan_not_found": "查无此配套",
+			"no_available_subscription_plans": "没有可用的订阅配套",
+			"user_no_subscribe": "您当前没有订阅任何配套",
+			"no_billing_information_record": "没有账单信息记录",
+			"no_invoice": "没有账单历史记录",
+			"switch_to_registered_country_region": "请切换到您注册的国家/地区订阅配套。",
+			"error": {
+				"INVALID_PAYMENT_METHOD": "不支持此支付方式",
+				"INVALID_PLAN": "查无此配套",
+				"USER_SUBSCRIBED_PLAN": "您已经订阅了配套",
+				"WALLET_NOT_FOUND": "未开通钱包功能",
+				"WALLET_INSUFFICIENT_BALANCE": "余额不足"
+			}
+		},
+		"payment_methods": {
+			"credit_debit_card": "信用卡/借记卡",
+			"moosan_pay": "Moosan支付"
+		},
+		"plans": {
+			"title": "配套",
+			"recommended": "推荐",
+			"save": "节省 {value}%",
+			"monthly_label": "每月",
+			"month_label": "月",
+			"billed_monthly": "按{billingCycle}计费",
+			"current_plan": "当前配套",
+			"change_plan_button": "更改配套",
+			"confirm_plan_button": "订阅",
+			"subscribe_to": "订阅{planName}",
+			"subscribe_button": "订阅"
+		},
+		"current_plan": {
+			"title": "当前配套",
+			"no_subscribe": "您当前没有订阅任何配套",
+			"per_month": "每月{amount}",
+			"due_date": "您的订阅将在{date}到期",
+			"cancel_plan_button": "取消订阅",
+			"cancelled": "您的订阅已取消，但仍然可用直到{date}。"
+		},
+		"unsubscribe_plan": {
+			"title": "取消您的订阅",
+			"current_plan": "当前配套",
+			"description": "您的订阅将被取消，但仍然可用直到{date}。",
+			"cancel_plan_button": "取消订阅",
+			"cancel_button": "取消"
+		},
+		"billing_information": {
+			"title": "账单信息",
+			"name": "姓名",
+			"address": "地址",
+			"update_information_button": "更新信息",
+			"save_button": "保存",
+			"full_name": {
+				"label": "姓名",
+				"placeholder": "姓名",
+				"validate": {
+					"required": "姓名不能为空"
+				}
+			},
+			"cca2": {
+				"label": "电话区号",
+				"placeholder": "电话区号",
+				"validate": {
+					"required": "电话区号不能为空"
+				}
+			},
+			"phone_number": {
+				"label": "电话号码",
+				"placeholder": "电话号码",
+				"validate": {
+					"required": "电话号码不能为空"
+				}
+			},
+			"address_line_1": {
+				"label": "地址1",
+				"placeholder": "地址1",
+				"validate": {
+					"required": "地址1不能为空"
+				}
+			},
+			"address_line_2": {
+				"label": "地址2",
+				"placeholder": "地址2",
+				"validate": {
+					"required": "地址2不能为空"
+				}
+			},
+			"city": {
+				"label": "城市",
+				"placeholder": "城市",
+				"validate": {
+					"required": "城市不能为空"
+				}
+			},
+			"state": {
+				"label": "州",
+				"placeholder": "州",
+				"validate": {
+					"required": "州不能为空"
+				}
+			},
+			"postal_code": {
+				"label": "邮政编码",
+				"placeholder": "邮政编码",
+				"validate": {
+					"required": "邮政编码不能为空"
+				}
+			}
+		},
+		"invoice_history": {
+			"title": "账单历史",
+			"status": {
+				"pending": "待支付",
+				"completed": "已支付",
+				"failed": "支付失败",
+				"cancelled": "已取消"
+			}
+		}
+	},
+	"WalletPage": {
+		"metadata": {
+			"title": "钱包 | MOOSAN Durian Club",
+			"description": "钱包 | MOOSAN Durian Club"
+		},
+		"response": {
+			"no_transaction": "无交易记录",
+			"switch_to_registered_country_region": "请切换到您注册的国家/地区进行支付。",
+			"no_details": "无详细信息",
+			"error": "系统错误"
+		},
+		"title": "MOOSAN钱包",
+		"points": "分数",
+		"topup": {
+			"title": "充值",
+			"desc": "选择您的充值金额",
+			"payment": "支付方式",
+			"edit": "编辑",
+			"total": "总额",
+			"pay": "支付",
+			"cancel": "取消"
+		},
+		"payment_methods": {
+			"credit_debit_card": "信用卡/借记卡"
+		},
+		"history": {
+			"title": "交易记录",
+			"search": "搜索",
+			"last_7": "最近七天",
+			"last_30": "最近三十天",
+			"last_year": "去年",
+			"amount": "Amount",
+			"date": "日期",
+			"payment": "付款",
+			"topup": "充值"
+		},
+		"txn_details": {
+			"title": {
+				"payment": "付款详情",
+				"topup": "充值详情"
+			},
+			"payment": "支付方式",
+			"transaction": "交易详情",
+			"invoice": "发票号",
+			"receipt": "Receipt SN",
+			"reference": "参考号",
+			"status": {
+				"title": "状态",
+				"pending": "待支付",
+				"failed": "Failed",
+				"cancelled": "Cancelled",
+				"completed": "已支付"
+			}
+		}
+	},
+	"NotFoundPage": {
+		"metadata": {
+			"title": "页面找不到 - Moosan榴莲俱乐部",
+			"description": "Moosan榴莲俱乐部"
+		},
+		"title": "很抱歉，你要查找的网页找不到。",
+		"return_home_link": "返回首页",
+		"return_dashboard_link": "返回仪表盘"
+	},
+	"UnderMaintenancePage": {
+		"metadata": {
+			"title": "网站维护中 - Moosan榴莲俱乐部",
+			"description": "Moosan榴莲俱乐部"
+		},
+		"title": "稍等一下",
+		"description": "我们正在更新网页，请稍后再来。",
+		"return_home_link": "返回首页"
+	},
+	"Error": {
+		"response": {
+			"error": "系统错误",
+
+			"VERIFICATION_CODE_ERROR": "验证码错误",
+			"VERIFICATION_CODE_FAILED": "验证码发送失败",
+			"INVALID_VERIFICATION_CODE": "验证码无效",
+			"VERIFICATION_CODE_EXPIRED": "验证码已过期",
+
+			"INVALID_PLAN": "查无此配套",
+			"WALLET_INSUFFICIENT_BALANCE": "余额不足",
+
+			"WALLET_NOT_FOUND": "钱包未找到",
+			"PIN_NOT_ENABLED": "PIN未开通",
+			"PIN_LOCKED": "PIN已锁定，请在{value}后重试",
+			"INVALID_PIN": "PIN错误，还剩{value}次尝试机会",
+			"PIN_ALREADY_ENABLED": "PIN已开通",
+			"PIN_DECRYPTION_FAILED": "PIN解密失败",
+			"INVALID_PIN_LENGTH": "PIN长度无效",
+			"PIN_HASHING_FAILED": "PIN加密失败",
+			"PIN_SAME_AS_OLD": "新PIN不能与旧PIN相同",
+			"WRONG_CURRENT_PASSWORD": "当前密码错误",
+			"SAME_WITH_CURRENT_PASSWORD": "新密码不能与当前密码相同",
+
+			"INVALID_PAYMENT_COUNTRY": "Invalid country for payment provider",
+			"INVALID_PAYMENT_METHOD": "不支持此支付方式",
+			"INVALID_TRANSACTION_TYPE": "不支持此交易类型",
+			"INVALID_COUNTRY_ID": "不支持此国家/地区",
+			"COUNTRY_NOT_FOUND": "Country not found",
+			"INVALID_PHONE_NUMBER": "Invalid Phone Number",
+
+			"FAILED_TO_REQUEST_QR_CODE": "Failed to request QR code",
+			"FAILED_TO_CREATE_TRANSACTION": "创建交易失败",
+			"INVALID_PLAN_ID": "查无此配套",
+			"USER_SUBSCRIBED_PLAN": "您已经订阅了配套",
+
+			"NO_PENDING_TRANSACTION": "无待处理交易"
+		},
+		"INVALID_CREDENTIALS": "用户名或密码错误",
+		"UNAUTHORIZED_ACCESS": "未授权访问",
+		"SERVER_ERROR": "服务器错误",
+		"INCOMPLETE_DATA_FROM_SERVER": "来自服务器的数据不完整",
+		"CATEGORY_NOT_FOUND": "分类不存在，稍后再来。",
+		"PRODUCT_NOT_FOUND": "商品不存在，稍后再来",
+		"CHECKOUT_ORDER_FAILED": "结帐订单失败",
+		"FILE": {
+			"INVALID_FILE_SIZE": "文件大小不能大于 {value} MB",
+			"INVALID_FILE_TYPE": "文件类型不支持"
+		},
+		"return_home_link": "返回首页"
+	},
+	"Payment": {
+		"metadata": {
+			"title": "支付系统",
+			"description": "支付系统"
+		},
+		"response": {
+			"error": "系统错误",
+			"switch_to_registered_country_region": "请切换到您注册的国家/地区进行支付。",
+			"success": "Payment successful",
+			"done": "Done",
+			"failed": "Payment Failed"
+		},
+		"title": "支付方式",
+		"no_payment_methods_available": "暂时没有可用的支付方式",
+		"waiting_payment_details": "等待支付详情...",
+		"payment_method_not_supported": "暂不支持此支付方式",
+		"status": {
+			"pending": "待支付",
+			"completed": "支付成功",
+			"failed": "支付失败",
+			"cancelled": "已取消支付"
+		},
+		"moosan_pay": {
+			"setup_pin": "请前往设置6位数PIN码",
+			"continue_button": "使用MossanPay支付",
+			"pin": {
+				"label": "请输入您的PIN码以继续支付",
+				"validate": {
+					"length": "PIN码必须至少包含6个数字",
+					"number": "PIN码必须包含数字",
+					"required": "PIN码不能为空"
+				}
+			},
+			"pay_button": "支付",
+			"cancel_button": "取消"
+		},
+		"qr_pay": {
+			"title": "扫码支付",
+			"payment_amount": "应付金额 {value}",
+			"payment_channel": "使用微信/支付宝支付",
+			"payment_terms": "已阅读并同意<link1>《支付条款》</link1>",
+			"continue_button": "继续扫码支付",
+			"cancel_button": "取消"
+		}
+	},
+	"MyGamePage": {
+		"metadata": {
+			"title": "我的游戏 | MOOSAN Durian Club",
+			"description": "我的游戏 | MOOSAN Durian Club"
+		},
+		"mygame": {
+			"heading_game_card": "游戏卡牌",
+			"Label_search": "搜索",
+			"Label_redeem_game_card": "兑换您的游戏卡",
+			"Label_redemption_histroy": "兑换历史",
+			"Label_enter_code": "输入您的代码",
+			"Label_filter": "筛选",
+			"Label_filter_by_rarity": "稀有度筛选",
+			"Label_cancel": "取消",
+			"Label_apply": "应用"
+		}
+	}
+}

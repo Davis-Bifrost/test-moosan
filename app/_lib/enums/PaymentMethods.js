@@ -1,0 +1,13 @@
+const PaymentMethods = {
+	CREDIT_DEBIT_CARD: 'CREDIT_DEBIT_CARD',
+	MOOSAN_PAY: 'MOOSAN_PAY',
+	QR_PAY: 'QR_PAY',
+	ALIPAY: 'ALIPAY',
+	WECHAT_PAY: 'WECHAT_PAY ',
+	PAYPAL: 'PAYPAL',
+	APPLE_PAY: 'APPLE_PAY',
+	GOOGLE_PAY: 'GOOGLE_PAY',
+	BANK: 'BANK',
+};
+
+export default PaymentMethods;

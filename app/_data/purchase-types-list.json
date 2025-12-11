@@ -1,0 +1,65 @@
+[
+	{
+		"title": {
+			"en-my": "All",
+			"zh-my": "全部",
+			"zh-cn": "全部"
+		},
+		"type": "ALL",
+		"countType": "allCount"
+	},
+	{
+		"title": {
+			"en-my": "To Pay",
+			"zh-my": "付款",
+			"zh-cn": "付款"
+		},
+		"type": "TO_PAY",
+		"countType": "toPayCount"
+	},
+	{
+		"title": {
+			"en-my": "To Ship",
+			"zh-my": "待出货",
+			"zh-cn": "待出货"
+		},
+		"type": "TO_SHIP",
+		"countType": "toShipCount"
+	},
+	{
+		"title": {
+			"en-my": "To Receive",
+			"zh-my": "待收货",
+			"zh-cn": "待收货"
+		},
+		"type": "TO_RECEIVE",
+		"countType": "toReceiveCount"
+	},
+	{
+		"title": {
+			"en-my": "Completed",
+			"zh-my": "完成",
+			"zh-cn": "完成"
+		},
+		"type": "COMPLETED",
+		"countType": "completedCount"
+	},
+	{
+		"title": {
+			"en-my": "Cancelled",
+			"zh-my": "已取消",
+			"zh-cn": "已取消"
+		},
+		"type": "CANCELLED",
+		"countType": "cancelledCount"
+	},
+	{
+		"title": {
+			"en-my": "Return Refund",
+			"zh-my": "退货退款",
+			"zh-cn": "退货退款"
+		},
+		"type": "RETURN_REFUND",
+		"countType": "returnRefundCount"
+	}
+]

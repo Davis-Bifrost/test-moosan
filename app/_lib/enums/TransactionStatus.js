@@ -1,0 +1,12 @@
+const TransactionStatus = {
+	PENDING: 'PENDING',
+	IN_PROGRESS: 'IN_PROGRESS',
+	COMPLETED: 'COMPLETED',
+	FAILED: 'FAILED',
+	CANCELLED: 'CANCELLED',
+	REFUNDED: 'REFUNDED',
+	DECLINED: 'DECLINED',
+	AUTHORIZED: 'AUTHORIZED',
+};
+
+export default TransactionStatus;

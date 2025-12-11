@@ -1,0 +1,11 @@
+const TransactionType = {
+	PAYMENT: 'PAYMENT',
+	ORDER_PAYMENT: 'ORDER_PAYMENT',
+	SUBSCRIPTION: 'SUBSCRIPTION',
+	RELOAD: 'RELOAD',
+	TRANSFER: 'TRANSFER',
+	REFUND: 'REFUND',
+	REWARD: 'REWARD',
+};
+
+export default TransactionType;

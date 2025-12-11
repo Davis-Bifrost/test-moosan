@@ -1,0 +1,1374 @@
+{
+	"ChooseCountryRegionPage": {
+		"metadata": {
+			"title": "Choose your country or region - Moosan",
+			"description": "Select your country or region to view the Moosan website, all in your preferred language."
+		},
+		"title": "Choose Your Country or Region",
+		"asia_pacific": "Asia Pacific"
+	},
+	"MainEventsPage": {
+		"metadata": {
+			"title": "Events | MOOSAN Durian Club",
+			"description": "Events | MOOSAN Durian Club"
+		},
+		"banner_title": "Durian\nCarnival 2023",
+		"title": "Events & Activities",
+		"musang_king_experience_hub": "Musang King\nExperience Hub",
+		"experience_hub": {
+			"shanghai": {
+				"title": "Shanghai",
+				"venue": "Under Renovation"
+			},
+			"kualalumpur": {
+				"title": "Kuala Lumpur",
+				"venue": "The Vertical Business Suite II, Tower B, Bangsar South, Petaling Jaya, KL"
+			},
+			"pahang": {
+				"title": "Raub, Pahang",
+				"venue": "Raub District, Pahang, Malaysia"
+			},
+			"singapore": {
+				"title": "Singapore",
+				"venue": "Under Renovation"
+			}
+		}
+	},
+	"MainGamesPage": {
+		"metadata": {
+			"title": "Games | MOOSAN Durian Club",
+			"description": "Games | MOOSAN Durian Club"
+		},
+		"character_card": {
+			"title": "Character Card",
+			"character": {
+				"charming": "Charming",
+				"wolverine": "Wolverine",
+				"gourd_doll": "Gourd Doll",
+				"ingot_merchant": "Ingot Merchant",
+				"bao_shu_sheng": "Bao Shu Sheng",
+				"red_overlord": "Red Overlord",
+				"xiao_qing_tou": "Xiao Qing Tou",
+				"candy_girl": "Candy Girl"
+			}
+		},
+		"props_card": {
+			"title": "Props Card",
+			"props": {
+				"mofazhongzi": "Mo Fa Zhong Zi",
+				"huoyanbaoshi": "Huo Yan Bao Shi",
+				"duxun": "Du Xun",
+				"fengyurupan": "Feng Yu Ru Pan",
+				"bianhua": "Bi An Hua"
+			},
+			"obtaining_probability": "Obtaining\nprobability"
+		},
+		"collect_card": {
+			"title": "Collect 5-star character cards\nfor amazing rewards!",
+			"cards": "Cards",
+			"rewards": {
+				"3cards": "Gain with ONE musang king durian",
+				"6cards": "Awarded premium gifts",
+				"12cards": "Entitled to ONE exclusive tour trip",
+				"24cards": "Awarded ONE musang king tree"
+			}
+		},
+		"banner": {
+			"top_up": {
+				"title": "Top Up",
+				"description": "Gain props card"
+			},
+			"order": {
+				"title": "Order Durian",
+				"description": "Scan QR code on the durian\nto get the game card"
+			}
+		},
+		"tabs": {
+			"characteristic": {
+				"title": "Characteristic",
+				"content": "Each character is divided into 5 major factions, namely metal, wood, water, fire, and earth.\n\nGold faction: Masters of the metal element, radiating a dazzling golden light. They possess the ability to manipulate metal, making it incredibly strong or flexible, and can use the energy of metal to attack enemies.\n\nFire faction: Powerful mages who wield the element of fire. They emit intense heat energy from their bodies. They excel in controlling flames and explosive power, reducing enemies to ashes in an instant."
+			},
+			"props_feature": {
+				"title": "Props Feature",
+				"content": "Card types commonly found in the Durian King Club include:\n\n1. Weapon cards: Increase attack power or trigger special skills.\n\n2. Armor cards: Enhance defense or provide additional protection.\n\n3. Healing cards: Restore health or heal teammates.\n\n4. Trap cards: Inflict damage or restrict enemy actions.\n\n5. Buff cards: Temporarily boost character abilities.\n\n6. Special effect cards: Represent various items that generate unique effects or alter game rules, such as teleportation scrolls or illusions. Using special effect cards can provide strategic advantages or confuse opponents."
+			},
+			"game_rules": {
+				"title": "Game Rules",
+				"content": "1. To start: Start with 12 cards drawn from your deck as your initial hand.\n\n2. Resources/Energy: Manage resources or energy to pay for card costs or trigger effects.\n\n3. Turn-based: Take turns drawing, playing cards, activating skills, or attacking opponents.\n\n4. Actions: Play cards, summon characters, cast spells, or attack during your turn.\n\n5. Attack/Defense: Use cards to attack opponents while defending your characters from harm.\n\n6. Special effects/Rules: Trigger effects like healing, drawing, or discarding cards based on specific conditions.\n\n7. Victory Conditions: Win by reducing opponents' life points to zero or achieving specific goals."
+			}
+		},
+		"events": {
+			"event_1": "Watch Game Guide 2.0\n(Earth System)",
+			"event_2": "[New product launch]\nHurry up to redeem gifts!",
+			"event_3": "[Open for Registration]\nSeason 1 offline card duel)"
+		}
+	},
+	"MainHomePage": {
+		"metadata": {
+			"title": "MOOSAN | DURIAN CLUB",
+			"description": "MOOSAN | DURIAN CLUB"
+		},
+		"title": {
+			"first_line": "THE JOY OF DURIAN",
+			"second_line": "MOOSAN DURIAN CLUB"
+		},
+		"subtitle": "Where to savor the exquisite durian, enjoy engaging gaming, and indulge in a unique shopping experience.",
+		"platform_features": {
+			"title": "Platform Features",
+			"item_1": {
+				"title": "Musang King Durian",
+				"subtitle": "Delicacy"
+			},
+			"item_2": {
+				"title": "NFT Card",
+				"subtitle": "Entertaining"
+			},
+			"item_3": {
+				"title": "Wealth Plan",
+				"subtitle": "Innovation"
+			},
+			"view_more_button": "View More"
+		},
+		"accomplished": {
+			"title": "We have\nAccomplished.",
+			"target_1": {
+				"title": "Tonnes of\nSold Durian"
+			},
+			"target_2": {
+				"title": "Global Events"
+			},
+			"target_3": {
+				"title": "Global Members"
+			}
+		},
+		"moosan": {
+			"intro_1": {
+				"title": "Luscious King of Fruit For All",
+				"description": "Let's encounter the most worthy and premium Musang King durians!",
+				"button": "Buy It Now"
+			},
+			"intro_2": {
+				"title": "Intriguing NFT Game Card Battles!",
+				"description": "Club members get exclusive NFT game cards with each durian purchase.",
+				"button": "Join Now"
+			},
+			"intro_3": {
+				"title": "Embrace Thorns, Radiate Fearless Allure.",
+				"description": "Take part in our platform's innovative program and unleash your financial freedom.",
+				"button": "Learn More"
+			}
+		},
+		"membership": {
+			"title": "Membership",
+			"collector": {
+				"title": "Collector"
+			},
+			"farm_master": {
+				"title": "Farm Master"
+			},
+			"orchard_master": {
+				"title": "Orchard Master"
+			},
+			"manor_lord": {
+				"title": "Manor Lord"
+			},
+			"more_details_link": "Details"
+		},
+		"social_game": {
+			"title": "Social x Game",
+			"about_game_button": "About Game",
+			"join_game_button": "Join Game"
+		},
+		"membership_packages": {
+			"title": "Membership Package",
+			"rmb": "RMB",
+			"month": "mth",
+			"highly_recommended": "Highly Recommended",
+			"entitled": "Entitled",
+			"items": {
+				"item_1": "{value} Moosan Points",
+				"item_2": "{value} Contribution Points",
+				"item_3": "x{value} Game Cards (monthly)"
+			},
+			"join_now_button": "Join Now"
+		}
+	},
+	"MainLayout": {
+		"login_link": "Login",
+		"logout_link": "Logout",
+		"my_account": "My Account",
+		"contact_us": "Contact Us",
+		"community": "Community",
+		"official_agent": "Official Agent"
+	},
+	"MainMembershipPage": {
+		"metadata": {
+			"title": "Membership | MOOSAN Durian Club",
+			"description": "Membership | MOOSAN Durian Club"
+		},
+		"title": "Using NFT (Non-Fungible Token) technology to generate. Earn contribution points and level up your badge by actively participating in the club and completing tasks.",
+		"badges": {
+			"gardener": "Gardener Badge",
+			"consultant": "Consultant Badge",
+			"member": "Member Badge",
+			"farmer": "Farmer Badge",
+			"garden_owner": "Garden Owner Badge",
+			"owner": "Owner Badge"
+		},
+		"benefits": {
+			"transparency": {
+				"title": "Transparency",
+				"description": "Order through the club's official website for transparent information on durian origin, cultivation, and harvest, ensuring traceability."
+			},
+			"quality": {
+				"title": "Quality",
+				"description": "We adhere to food safety standards, ensuring freshness, hygiene, and quality control, delivering premium Mao Shan Wang durians for your enjoyment."
+			},
+			"affordable": {
+				"title": "Affordable",
+				"description": "Buy directly from our plantation, bypassing middlemen, and enjoy the advantage of affordable prices. Consumers can purchase our products at lower costs."
+			},
+			"exclusivity": {
+				"title": "Exclusivity",
+				"description": "As a club member, exclusive perks, dedicated events, and unique experiences await you."
+			}
+		},
+		"growth_journey": {
+			"title": "Member's Growth Journey",
+			"journey1": {
+				"title": "Subscribe to join"
+			},
+			"journey2": {
+				"title": "Task-based contribution accumulation",
+				"description1": "Daily check-in",
+				"description2": "Upload video",
+				"description3": "Participate in meeting"
+			},
+			"journey3": {
+				"title": "Monthly Top Up 100 Contribution Points"
+			},
+			"journey4": {
+				"title": "1000 Points Per Level Promotion",
+				"description1": "Contribution value doubled"
+			},
+			"journey5": {
+				"title": "Redemption",
+				"description1": "Merchandise",
+				"description2": "Company equity"
+			}
+		},
+		"invitation": {
+			"title": "Calling all durian enthusiasts!\nConquer your taste buds with us.",
+			"description": "Join as a member for an extraordinary durian shopping experience and earn points for an exclusive overseas durian tasting.",
+			"button": "Sign Up"
+		}
+	},
+	"MainPlantationPage": {
+		"metadata": {
+			"title": "Plantation | MOOSAN Durian Club",
+			"description": "Plantation | MOOSAN Durian Club"
+		},
+		"title": "Welcome to Musang King\nDurian Plantation",
+		"subtitle": {
+			"arces": "Arces",
+			"total_arces": "200",
+			"arces_title": "Malaysia's Largest\nDurian Plantation",
+			"description": "Specialize in Musang King durian cultivation, research, and export. Our innovative plantation enables real-time monitoring of tree growth."
+		},
+		"gallery": {
+			"title": "Delivering 350 tons of Musang\nKing durians every year",
+			"eco_friendly": {
+				"title": "Eco-Friendly",
+				"description": "Dedicated to eco-friendly cultivation, we prioritize orchard ecology and soil health, using natural fertilizers and biological pest control."
+			},
+			"experience": {
+				"title": "Experience",
+				"description": "10+ years of experience. Our top-tier R&D team utilizes QR code tracking, advanced Israeli drainage systems, automated irrigation, and 24/7 CCTV surveillance."
+			},
+			"location": {
+				"title": "Location",
+				"description": "Pahang, the renowned birthplace of Musang King, with it's distinct advantage and the optimal conditions ensure exceptional quality and exquisite taste of our durians."
+			}
+		},
+		"durian_details": {
+			"exterior": {
+				"title": "Exterior",
+				"description": "Iconic Pentagon"
+			},
+			"taste": {
+				"title": "Taste",
+				"description": "Sweet Aftertaste"
+			},
+			"produce": {
+				"title": "Produce",
+				"description": "300 Tons"
+			},
+			"tree_maturity": {
+				"title": "Tree Maturity",
+				"description": "5 - 7 Years"
+			}
+		},
+		"durian_sales": {
+			"title": "Experience perfect freshness and savor delicious durians anytime! Our whole frozen durians with husk offer a uniquely fresh and flavorful taste.",
+			"freezing": {
+				"title": "Rapid Liquid Nitrogen Freezing",
+				"description": "Naturally ripened Musang King durians swiftly frozen using liquid nitrogen at -196 degrees Celsius, preserving ultimate freshness."
+			},
+			"quality_control": {
+				"title": "Strict Quality Control",
+				"description": "Meticulously handpicked, our AA-grade Mao Shan Wang durians undergo rigorous selection, from appearance to weight. Each durian is round, golden in color, and free of blemishes, meeting our brand's topmost criteria."
+			},
+			"packaging": {
+				"title": "Freshness sealed with full vacuum packaging",
+				"description": "Professionally designed for fresh and frozen whole durian, durian pulp, durian flesh and durian paste. Sorting the fruit before packing helps to preserve the durian and keep it long and fresh. It can produce 350-400 durian full-grain vacuum packaging per hour."
+			}
+		},
+		"food_certification": "Food Certification\nSpecifications & Licenses"
+	},
+	"PrivacyPolicyPage": {
+		"metadata": {
+			"title": "Privacy Policy | MOOSAN Durian Club",
+			"description": "Privacy Policy | MOOSAN Durian Club"
+		},
+		"content": {
+			"section1": {
+				"title": "Privacy Policy",
+				"p1": "This Privacy Policy provides our policy and practice in connection with 'personal information' or 'personally identifiable information' (used interchangeably in this Privacy Policy) that MOOSAN DURIAN CLUB ('MOOSAN DURIAN CLUB, we, us, or our') may obtain from you when you communicate with us online or offline. The term 'personal information' refers to the information connected to an individual person, such as name, physical address, date of birth, phone number, e-mail or another identifier that permits contacting of a specific person and other pieces of data that are maintained in personally identifiable form.",
+				"p2": "We value your rights and respect your concerns about your privacy. Please read the following to understand the types of information we may collect about our customers, the ways we may use and share that information and the measures we take to protect your privacy and personal information. Your use of this website constitutes your acceptance of this Privacy Policy and your consent to the practices described below. Please note that this Privacy Policy does not cover information that you submit on other websites, even if there is a link to such outside website on this website, there is a link from an outside website to this website, or we communicate with you on those other websites. The information you submit to any other website is governed by the privacy policies of those websites."
+			},
+			"section2": {
+				"title": "Information We Collect",
+				"p1": "We may obtain personal information about you on our website or at offline events. You may choose to provide personal information when you create an account or make a purchase on our website, subscribe to our electronic newsletter, participate at our offline event or contact us for customer service. The types of information you may provide to us include the following:",
+				"li1": {
+					"li1_1": "Date of birth and gender",
+					"li1_2": "Username and password",
+					"li1_3": "Contact information (e.g., postal address, telephone number, mobile phone number, email address)",
+					"li1_4": "Payment information",
+					"li1_5": "Content you may provide to us (e.g., photographs, videos, reviews, comments and responses)"
+				},
+				"p2": "In addition, when you use our website, we may collect certain information about your activities on our website by automated means, such as cookies, IP addresses, browsing history and service history.",
+				"p3": "If you are under thirteen years of age, you may look at our website but may not provide personal information or make a purchase. We do not knowingly collect any personal information from children under the age of thirteen."
+			},
+			"section3": {
+				"title": "How We Use the Information",
+				"p1": "We may use the personal information that we collect to provide you with products, information, and services; to process payment and access your purchase history; contact you regarding your purchases; communicating with you for account management and promotional purposes; and other matters related to your purchases and activities on our website. We may also contract with third-party advertising agencies, including the companies not affiliated with us, to send you information and promotional materials about our products based on the personal information we collect from you. We may also use your personal information to conduct, assess and improve our business operation, including: performing data analytics about our products and customers, detecting and preventing fraud, maintaining business systems and records, administering our electronic newsletter circulation system, and remaining in compliance with applicable laws and policies. We may also use the information in other ways for which a specific notice will be provided to you at the time of collection."
+			},
+			"section4": {
+				"title": "How We Share the Information",
+				"p1": "We may share your personal information with our corporate affiliates and their subsidiaries and affiliates, for purposes of technical support and other business co-operations. We may share the information with third party service providers that perform services on our behalf according to our instructions, such as fulfilling orders, delivering packages, sending postal mails or e-mails, analyzing customer data, providing marketing assistance, processing credit card payments, investigating fraudulent activities, conducting customer surveys and providing customer service. We do not authorize these third party companies to use or disclose the information except as necessary to perform services on our behalf or to comply with legal requirements. We may share your personal information with another company that buys some or all of our assets or shares, and that company may use and disclose personal information for purposes similar to what is described in this policy. We may also share and disclose your information with prospective business partners to evaluate a potential business transaction such as a merger or a joint venture.",
+				"p2": "In addition, we may share de-identified, aggregated information (i.e., the information that is not directly connected to your identity) about our customers with advertisers and marketing partners in order to gain insights about the market and improve our business performance. We may also contract with third party companies to collect information about your use of our website and other websites through technologies such as cookies, so that we may provide advertisements that are more relevant to your needs and interests based on your internet activity history. Those advertisements may appear either on our website, or on other websites.",
+				"p3": "We may disclose your personal information to law enforcement or other government authorities when required by law or when we believe such disclosure is necessary to prevent physical harm or financial loss or to assist an investigation of any illegal activity, suspected or actual.",
+				"p4": "We will always take steps to ensure that any of your information used by all third parties is properly protected in accordance with this policy and applicable laws. We will not otherwise share, sell or distribute any of the information you provide to us outside the scope described herein without your consent."
+			},
+			"section5": {
+				"title": "Data Transfer",
+				"p1": "We may transfer the personal information we collect to the entities located in the countries other than the country in which the information is originally collected where such entities administer and/or operate certain functions or services on our behalf, such as technical support, marketing assistance, data analytics and business administration. Those countries may not have the same data protection laws as your country of residence, but we take reasonable measures at all times to protect the personal information in transmitting, retaining and processing the information as described in this policy. We will refuse to transfer personal information if we believe that the information will not receive reasonable protection."
+			},
+			"section6": {
+				"title": "How We Protect Your Information",
+				"p1": "We take the appropriate and necessary technical and administrative measures to protect your personal information against any unlawful or unauthorized access, disclosure, misappropriation, alteration or loss. However, the transmission of information via the internet is not completely secure and we cannot guarantee the security of your data transmitted to our website. Any transmission of your personal information is at your own risk."
+			},
+			"section7": {
+				"title": "Your Rights and Choices",
+				"p1": "You have the following rights and choices in providing your information and choosing how we communicate with you:",
+				"p2": "Updating or correcting your personal information: You can view and update the information you provide to us by logging into your online account and accessing 'My Account' page.",
+				"p3": "Withdrawing consent and deleting your personal information: You may delete your information and withdraw your consent at any time by logging into your account and accessing 'My Account' page on our website. You may do the same by contacting us."
+			},
+			"section8": {
+				"title": "Tracking Technologies",
+				"p1": "Our website incorporates the technology to respond to your computer's 'do-not-track' signals; if you turn on the 'do-not-track' option on your browser, our website will respect such request.",
+				"p2": "Third parties that have content or services on our site may collect personal information about your browsing patterns or other online activities over time and across different sites when you use our website or service. These third parties do not change their tracking practices in response to 'do-not-track' signals from your web browser and we do not obligate these parties to honor 'do-not-track' signals."
+			},
+			"section9": {
+				"title": "Contacting Us",
+				"p1": "If you have any questions about our privacy or security practices, or if you would like to request access to or correction of your personal information, you can contact us at the following:",
+				"p2": "Moosan Durian Club (Kuala Lumpur Head Office) \nLevel 14-01-02-03, Vertical Business Suite II, Tower B, \nBangsar South, 59200 Kuala Lumpur, Malaysia. \n+603 9058 5699",
+				"p3": "Your right to access or correct your personal information is subject to applicable legal restrictions. We may take reasonable steps to verify your identity before granting access or making corrections.",
+				"p4": "If we need, or are required, to contact you concerning any event that involves your personal information, we may do so by e-mail, telephone, or mail."
+			},
+			"section10": {
+				"title": "Changes to This Policy",
+				"p1": "We may revise this policy periodically and without prior notice to you. You should review our privacy policy periodically so that you remain up-to-date on our current practices and any changes to our policy. We will note the effective date of the latest version at the end of each policy.",
+				"p2": "'Cookies' are small amounts of information which we store on your computer. Unless you have indicated your objection when disclosing your details to us, our system will issue cookies to your computer when you log on to the site. Cookies make it easier for you to log on to and use the site during future visits. They also allow us to monitor website traffic and to personalize the content of the site for you. You may set up your computer to reject cookies by activating the settings on your browser although, in that case, you may not be able to use certain features on our site. Please refer to the 'Help' file of your Internet Browser to learn how to either block all cookies or receive a warning before a cookie is stored."
+			}
+		}
+	},
+	"TermsOfServicePage": {
+		"metadata": {
+			"title": "Terms of Service | MOOSAN Durian Club",
+			"description": "Terms of Service | MOOSAN Durian Club"
+		},
+		"content": {
+			"section1": {
+				"title": "Terms of Service",
+				"p1": "Welcome to the MOOSAN DURIAN CLUB website. These are the terms and conditions provided by MOOSAN DURIAN CLUB on the website and subject to the following terms and conditions. Our privacy policy can also be found on the website which explains the policies with respect to information collected through the website. By accessing or using the site, you are acknowledging that you have read, understand, and agree to be bound by these Terms and Conditions. Please review your privacy policy which governs this site."
+			},
+			"section2": {
+				"title": "Products and Services Use",
+				"p1": "The products and services available on the site, including any samples that are provided, are for personal use only. You may not sell or resell any of the products, services, or samples that you purchase or receive from us. If a registered member does not comply or violates the terms and conditions in any way, we reserve the right to cancel the account with or without notice."
+			},
+			"section3": {
+				"title": "Intellectual Property",
+				"p1": "All information and content available on the site, including but not limited to its 'look and feel' trademarks, logos, service marks, text, graphics, logos, button icons, images, audio clips, data compilations and software, and the compilation and organization thereof (collectively, the 'Content') is the property of MOOSAN DURIAN CLUB our affiliates, partners or licensors, and is protected by Malaysia and international laws."
+			},
+			"section4": {
+				"title": "Comment submission policy",
+				"p1": "MOOSAN DURIAN CLUB encourages members to leave comments on the sites. You must be a registered member to submit a user comment on the website. User comments are subject to the following: Must be respectful of others and stay on relevant product. Do not submit anything illegal, threatening, abusive, harassing, obscene, defamatory, any material that would violate the law or the rights of others. Repeated posts in multiple places are not allowed."
+			},
+			"section5": {
+				"title": "Your Account",
+				"p1": "You may choose to register at our site if you are over 13 years of age. Do not register if you are not over the age of 13. When you are eligible for membership, you are responsible for maintaining your account, username, password confidential. You are responsible for keeping such information complete and up to date. If you are accessing the site on someone else's behalf, you represent that you have authority to bind that person as the principal to all Terms and Conditions."
+			},
+			"section6": {
+				"title": "Third party links",
+				"p1": "We are not responsible for the content of any off-website pages or any other websites linked to or from the Site. Links appearing on the Site are for convenience only and are not an endorsed by us, our affiliates or our partners of the referenced content, product, service, or supplier. Linking to or surfing any off-website pages or other websites is at your own risk. We are in no way responsible for examining or evaluating, and we do not warrant the offerings of, off-website pages or any other websites linked to or from the Site, nor do we assume any responsibility or liability for the actions, content, products, or services of such pages and websites, including, without limitation, their privacy policies and terms and conditions. You should carefully review the terms and conditions and privacy policies of all off-website pages and other websites that you visit."
+			},
+			"section7": {
+				"title": "Copyright Complaints",
+				"p1": "MOOSAN DURIAN CLUB respects the intellectual property of others. If you feel that any of the work has been copied on the site that constitutes copyright infringement, please notify us by contacting customer service via email: marketing.info@thegreenvalley.com.my. Please include the content that is claimed to have been infringed and a statement by you that states that the information in your notice is accurate."
+			}
+		}
+	},
+	"----------------------------------------------------------------------------------------------------": "----------",
+	"AccountPage": {
+		"metadata": {
+			"title": "Account Settings| MOOSAN Durian Club",
+			"description": "Account Settings | MOOSAN Durian Club"
+		},
+		"title": "Account",
+		"subtitle": "Manage and protect your account",
+		"personal_info": {
+			"title": "Personal Information",
+			"description": "Provide your personal information to help us serve you better",
+			"subtitle": "Personal Information",
+			"edit_button": "Edit",
+			"cancel_button": "Cancel",
+			"save_button": "Save",
+			"select_image_button": "Select Image",
+			"file_size": {
+				"title": "File Size",
+				"description": "Maximum 1 MB"
+			},
+			"file_extension": {
+				"title": "File Extension",
+				"description": ".JPEG, .PNG"
+			},
+			"username": {
+				"label": "Username"
+			},
+			"phone_number": {
+				"label": "Phone Number"
+			},
+			"country": {
+				"label": "Country"
+			},
+			"nickname": {
+				"label": "Nickname",
+				"placeholder": "Enter your nickname",
+				"validate": {
+					"required": "Nickname is required",
+					"not_provided": "Not provided"
+				}
+			},
+			"fullname": {
+				"label": "Full Name",
+				"placeholder": "Enter your full name",
+				"validate": {
+					"required": "Full Name is required",
+					"not_provided": "Not provided"
+				}
+			},
+			"email_address": {
+				"label": "Email address",
+				"placeholder": "Enter your email address",
+				"validate": {
+					"invalid_format": "Invalid email address",
+					"required": "Email address is required",
+					"not_provided": "Not provided"
+				}
+			},
+			"gender": {
+				"label": "Gender",
+				"placeholder": "Select your gender",
+				"validate": {
+					"required": "Gender is required",
+					"not_provided": "Not provided"
+				}
+			},
+			"date_of_birth": {
+				"label": "Date of Birth",
+				"placeholder": "Select your date of birth",
+				"validate": {
+					"required": "Date of Birth is required",
+					"not_provided": "Not provided"
+				}
+			}
+		},
+		"login_security": {
+			"title": "Login & Security",
+			"description": "Update your password and secure your account",
+			"subtitle": "Login & Security",
+			"update_button": "Update",
+			"cancel_button": "Cancel",
+			"password": {
+				"title": "Login",
+				"subtitle": "Reset Password",
+				"current_password": {
+					"label": "Current password",
+					"validate": {
+						"required": "Current password is required"
+					}
+				},
+				"new_password": {
+					"label": "New password",
+					"validate": {
+						"min_length": "New password must be at least 8 characters",
+						"lowercase": "New password must contain at least 1 lowercase letter",
+						"uppercase": "New password must contain at least 1 uppercase letter",
+						"number": "New password must contain at least 1 number",
+						"required": "New password is required"
+					},
+					"validation_hint": "Your password should be at least 8 characters, and include 1 upper case letter, 1 lower case letter and 1 number"
+				},
+				"confirm_password": {
+					"label": "Confirm password",
+					"validate": {
+						"required": "Confirm password is required",
+						"not_match": "New password and confirm password do not match"
+					}
+				},
+				"update_password_button": "Update Password",
+				"reset_password_success_message": "Your password has been updated successfully"
+			},
+			"pin": {
+				"title": "PIN",
+				"subtitle": "Change 6-digit PIN",
+				"setup_button": "Setup",
+				"update_button": "Update",
+				"close_button": "Close",
+				"change_pin": {
+					"title": "Change 6-digit PIN",
+					"subtitle": "To verify your identity, please enter your current 6-digit PIN",
+					"label": "PIN",
+					"validate": {
+						"length": "PIN must be at least 6 characters",
+						"number": "PIN must contain only numbers",
+						"required": "Current PIN is required"
+					}
+				},
+				"new_pin": {
+					"title": "Enter new 6-digit PIN",
+					"label": "Set your New PIN",
+					"validate": {
+						"length": "PIN must be at least 6 characters",
+						"number": "PIN must contain only numbers",
+						"required": "New PIN is required"
+					}
+				},
+				"confirm_pin": {
+					"label": "Confirm your PIN",
+					"validate": {
+						"not_match": "New PIN and confirm PIN do not match"
+					}
+				},
+				"submit_button": "Submit",
+				"setup_pin_success": "Your 6-digit PIN has been set up successfully"
+			}
+		},
+		"payment_methods": {
+			"title": "Payment Methods",
+			"description": "Manage your payment methods",
+			"subtitle": "Payment Methods"
+		},
+		"address": {
+			"response": {
+				"ADDRESS_NOT_FOUND": "Address not found, please add a new address."
+			},
+			"title": "Address",
+			"description": "Manage your shipping address",
+			"subtitle": "My Addresses",
+			"add_new_address_button": "Add New Address",
+			"edit_button": "Edit",
+			"default_address_label": "Default",
+			"manage_address": {
+				"new_address": "New Address",
+				"edit_address": "Edit Address",
+				"submit_button": "Submit",
+				"cancel_button": "Cancel",
+				"confirm_button": "Confirm"
+			},
+			"full_name": {
+				"label": "Full Name",
+				"placeholder": "Full Name",
+				"validate": {
+					"required": "Full Name is required"
+				}
+			},
+			"cca2": {
+				"label": "Dial Code",
+				"placeholder": "Dial Code",
+				"validate": {
+					"required": "Dial Code is required"
+				}
+			},
+			"phone_number": {
+				"label": "Phone Number",
+				"placeholder": "Phone Number",
+				"validate": {
+					"required": "Phone Number is required"
+				}
+			},
+			"address_line_1": {
+				"label": "Address Line 1",
+				"placeholder": "Address Line 1",
+				"validate": {
+					"required": "Address Line 1 is required"
+				}
+			},
+			"address_line_2": {
+				"label": "Address Line 2",
+				"placeholder": "Address Line 2",
+				"validate": {
+					"required": "Address Line 2 is required"
+				}
+			},
+			"city": {
+				"label": "City",
+				"placeholder": "City",
+				"validate": {
+					"required": "City is required"
+				}
+			},
+			"state": {
+				"label": "State",
+				"placeholder": "State",
+				"validate": {
+					"required": "State is required"
+				}
+			},
+			"postal_code": {
+				"label": "Postal Code",
+				"placeholder": "Postal Code",
+				"validate": {
+					"required": "Postal Code is required"
+				}
+			},
+			"country": {
+				"label": "Country",
+				"placeholder": "Country"
+			},
+			"default_address": {
+				"label": "Default Address"
+			}
+		}
+	},
+	"AuthenticationPage": {
+		"auth": {
+			"title": "Join MOOSAN \nDURIAN CLUB & \nbe the KING as \nyou wish.",
+			"legacy_link": "Protected by reCAPTCHA and subject to the <link_pp>MOOSAN Privacy Policy</link_pp> and <link_ts>Terms of Service</link_ts>.",
+			"get_help_link": "Having troubles? <link>Get help</link>"
+		},
+		"login": {
+			"metadata": {
+				"title": "Sign In | MOOSAN Durian Club",
+				"description": "MOOSAN Durian Club"
+			},
+			"title": "Sign In",
+			"signup_link": "Not registered yet? <link>Create an account now!</link>",
+			"wechat_button": "Sign in with WeChat",
+			"or_label": "or",
+			"button": "Sign In",
+			"forgot_password_link": "Forgot password?"
+		},
+		"signup": {
+			"metadata": {
+				"title": "Sign Up | MOOSAN Durian Club",
+				"description": "MOOSAN Durian Club"
+			},
+			"title": "Sign Up",
+			"login_link": "Already have an account? <link>Sign In</link>",
+			"wechat_button": "Sign up with WeChat",
+			"or_label": "or",
+			"verification_code_button": "Get Code",
+			"verification_code_sent": "A message with a verification code has been sent to your device",
+			"button": "Sign Up"
+		},
+		"forgot_password": {
+			"metadata": {
+				"title": "Forgot Password | MOOSAN Durian Club",
+				"description": "MOOSAN Durian Club"
+			},
+			"title": "Forgot Password",
+			"description": "No worries! Just enter your phone number and we'll send you a verification code to reset your password.",
+			"button": "Next",
+			"just_remembered_link": "Just remembered? <link>Sign In</link>",
+			"create_new_password": {
+				"title": "Create New Password",
+				"description": "Please create a new password that you don't use on any other site.",
+				"button": "Reset Password"
+			},
+			"password": {
+				"new_password": {
+					"label": "New password",
+					"validate": {
+						"min_length": "New password must be at least 8 characters",
+						"lowercase": "New password must contain at least 1 lowercase letter",
+						"uppercase": "New password must contain at least 1 uppercase letter",
+						"number": "New password must contain at least 1 number",
+						"required": "New password is required"
+					},
+					"validation_hint": "Your password should be at least 8 characters, and include 1 upper case letter, 1 lower case letter and 1 number"
+				},
+				"confirm_password": {
+					"label": "Confirm password",
+					"validate": {
+						"required": "Confirm password is required",
+						"not_match": "New password and confirm password do not match"
+					}
+				},
+				"update_password_button": "Update Password",
+				"reset_password_success_message": "Your password has been updated successfully"
+			}
+		},
+		"logout": {
+			"title": "Sign Out"
+		},
+		"name": {
+			"label": "Name",
+			"placeholder": "Enter your name",
+			"validate": {
+				"required": "Name is required"
+			}
+		},
+		"dial_code": {
+			"label": "Dial Code",
+			"placeholder": "Select your dial code",
+			"validate": {
+				"required": "Dial Code is required"
+			}
+		},
+		"phone_number": {
+			"label": "Phone number",
+			"placeholder": "Enter your phone number",
+			"validate": {
+				"required": "Phone number is required"
+			}
+		},
+		"password": {
+			"label": "Password",
+			"new_password": "New Password",
+			"confirm_password": "Confirm Password",
+			"placeholder": "Enter your password",
+			"validate": {
+				"min_length": "Password must be at least 8 characters",
+				"lowercase": "Password must contain at least 1 lowercase letter",
+				"uppercase": "Password must contain at least 1 uppercase letter",
+				"number": "Password must contain at least 1 number",
+				"required": "Password is required"
+			},
+			"validation_hint": "Your password should be at least 8 characters, and include 1 upper case letter, 1 lower case letter and 1 number"
+		},
+		"referral_code": {
+			"label": "Referral Code",
+			"validate": {
+				"required": "Referral code is required"
+			}
+		},
+		"verification_code": {
+			"label": "Verification Code",
+			"validate": {
+				"required": "Verification Code is required"
+			}
+		},
+		"terms_and_conditions": {
+			"label": "By clicking Sign up, I agree that I have read and accepted the <link1>Terms of Use</link1> and <link2>Privacy Policy</link2>",
+			"validate": {
+				"required": "You must agree to the Terms of Use and Privacy Policy."
+			}
+		}
+	},
+	"DashboardPage": {
+		"metadata": {
+			"title": "Dashboard",
+			"description": "Dashboard"
+		},
+		"welcome_title": "Welcome to MOOSAN.",
+		"welcome_back_title": "Hello {name}, Welcome back!",
+		"game_card": {
+			"title": "Game Card",
+			"view_all_link": "View All"
+		},
+		"missions_title": "Missions",
+		"promotions_title": "Promotions",
+		"profile": {
+			"member_level": "Member Level",
+			"points": "Points",
+			"contribution_points": "Contribution Points",
+			"cat_stone": "Cat Stone",
+			"link": "Go to Profile"
+		},
+		"invitation": {
+			"title": "Invite people to join MOOSAN",
+			"copy_link_button": "Copy Invite Link",
+			"copied": "Copied!",
+			"download_qr_button": "Download QR code"
+		},
+		"navigation_bar": {
+			"help_center": {
+				"title": "Help Center",
+				"description": "Having trouble in MOOSAN? please contact us.",
+				"link": "Go to Help Center"
+			}
+		}
+	},
+	"MallPage": {
+		"metadata": {
+			"title": "Mall | MOOSAN Durian Club",
+			"description": "Mall | MOOSAN Durian Club"
+		},
+		"title": "Select the products you would like to buy.",
+		"cart": {
+			"metadata": {
+				"title": "Shopping Cart | MOOSAN Durian Club",
+				"description": "Shopping Cart | MOOSAN Durian Club"
+			},
+			"title": "Confirm the products you would like to checkout.",
+			"cart_label_Quantity": "Quantity",
+			"cart_label_Recently": "Recently added item",
+			"cart_label_shoppingCart": "Shopping Cart",
+			"cart_label_2": "Member :",
+			"cart_label_3": "NON Member :",
+			"cart_label_4": "MOOSAN Club members will enjoy a special rate for any purchase.",
+			"cart_label_5": "Save",
+			"cart_label_Delete_Item": "Delete Item",
+			"cart_label_Delete_single": "Do you want to delete this item from your cart?",
+			"cart_label_Delete_multiple": "Do you want to delete {value} item from your cart?",
+			"cart_label_Select_All": "Select All",
+			"cart_button_View_Cart": "View Cart",
+			"cart_button_Delete": "Delete",
+			"cart_button_Cancle": "Cancel"
+		},
+		"product": {
+			"metadata": {
+				"title": "Product | MOOSAN Durian Club",
+				"description": "Product | MOOSAN Durian Club"
+			},
+			"moonsan_member": "MOOSAN Member",
+			"non_member": "Non-Member",
+			"product_label_variation": "Variation",
+			"product_label_Free_gift": "*Free gift only applicable for member",
+			"product_label_Brand": "Brand",
+			"product_label_Origin": "Origin",
+			"product_label_Desc": "Description",
+			"product_Moosan_memebers_pay": "MOOSAN members pay",
+			"product_not_Moosan_memebers_pay": "Not a MOOSAN member yet?",
+			"product_add_to_cart_button": "Add to Cart",
+			"price_save": "Save",
+			"button_Join": "Join",
+			"add_to_car_message": "Item has been added to your shopping cart"
+		},
+		"checkout": {
+			"metadata": {
+				"title": "Checkout | MOOSAN Durian Club",
+				"description": "Checkout | MOOSAN Durian Club"
+			},
+			"title": "Place Order",
+			"checkout_title_Delivery_Address": "Delivery Address",
+			"checkout_label_Change": "Change",
+			"checkout_title_Products_Ordered": "Products Ordered",
+			"checkout_label_Unit_Price": "Unit Price",
+			"checkout_label_Quantity": "Quantity",
+			"checkout_label_Item_Subtotal": "Item Subtotal",
+			"checkout_label_5": "Unit Price",
+			"checkout_label_Total": "Total :",
+			"checkout_label_Moosan_member_pay": "Become a Moosan member and pay only:",
+			"checkout_label_Shipping_Option": "Shipping Option :",
+			"no_shipping_options_available": "No shipping options are available",
+			"checkout_label_Payment_Method": "Payment Method",
+			"no_payment_methods_available": "No payment methods are available",
+			"checkout_label_Merchandise_Subtotal": "Merchandise Subtotal :",
+			"checkout_label_Shipping_Total": "Shipping Total :",
+			"checkout_label_Total_Payment": "Total Payment :",
+			"checkout_label_Total_Moosan_Point": "MOOSAN points Redeem :",
+			"checkout_label_Tax": "Tax :",
+			"checkout_label_Moonsan_Point_value": "MOOSAN {value} points",
+			"checkout_label_items": "items",
+			"checkout_delivery_label": "Standard Delivery",
+			"checkout_label_receive_by": "Receive by",
+			"checkout_payment_Online_Banking": "Online Banking",
+			"checkout_payment_Moonsan_Point": "MOOSAN points",
+			"checkout_payment_Card": "Credit/Debit Card",
+			"checkout_payment_Select": "Select payment account",
+			"checkout_payment_New_Card": "Pay With New Card",
+			"checkout_button_Join": "Join",
+			"checkout_button_checkout": "Checkout",
+			"checkout_button_Place_Order": "Place Order"
+		},
+		"response": {
+			"switch_to_registered_country_region": "Please switch to the registered country or region to buy.",
+			"empty_item": "No item in cart",
+			"refresh_required_checkout": "Your cart has been updated. Please refresh and try again.",
+			"select_payment_method": "Please select a payment method",
+			"select_address": "Please select an address",
+			"close_button": "Close",
+			"refresh_button": "Refresh"
+		},
+		"server_error": "INTERNAL SERVER ERROR"
+	},
+	"PurchasePage": {
+		"metadata": {
+			"title": "MOOSAN | DURIAN CLUB",
+			"description": "MOOSAN | DURIAN CLUB"
+		},
+		"error": {
+			"no_order_records": "No orders yet",
+			"content_error": "Content Error"
+		},
+		"order_id": "Order ID",
+		"varation_label": "Variation",
+		"order_total": "Order Total",
+		"pay_order_button": "Pay",
+		"order_received_button": "Order Received",
+		"request_return_refund_button": "Request For Return/Refund",
+		"cancel_order_button": "Cancel Order",
+		"purchase_status_types": {
+			"ORDER_TO_PAY": "To Pay",
+			"ORDER_TO_SHIP": "To Ship",
+			"ORDER_OUT_FOR_DELIVERY": "To Receive",
+			"ORDER_DELIVERED": "Delivered",
+			"ORDER_COMPLETED": "Completed",
+			"ORDER_CANCELLED": "Cancelled",
+			"ORDER_REFUND_REQUESTED": "Refund Requested",
+			"ORDER_REFUNDED": "Refund Completed",
+			"ORDER_REFUND_REQUEST_CANCELLED": "Request Cancelled",
+			"ORDER_RETURN_REQUESTED": "Return Requested",
+			"ORDER_RETURNED": "Return Completed",
+			"ORDER_RETURN_REQUEST_CANCELLED": "Request Cancelled",
+			"order_unknown": "Unknown"
+		},
+		"purchase_status_steps": {
+			"ORDER_PLACED": "Order Placed",
+			"ORDER_PAID": "Order Paid",
+			"ORDER_SHIPPED_OUT": "Order Shipped Out",
+			"ORDER_RECEIVED": "Order Received",
+			"ORDER_DELIVERED": "Order Delivered",
+			"ORDER_COMPLETED": "Order Completed"
+		},
+		"delivery_address": "Delivery Address",
+		"merchandise_subtotal": "Merchandise Subtotal",
+		"shipping_fee": "Shipping Fee",
+		"moosan_points": "MOOSAN Points",
+		"payment_method": "Payment Method",
+		"payment_method_label_moosan": "MoosanPay",
+		"payment_method_label_QR": "QR pay",
+		"cancellation_label_completed": "Cancellation Completed",
+		"cancellation_label_time": "On {time}",
+		"order_cancel_modal": {
+			"title": "Cancel order",
+			"content": "Are you sure you want to cancel this order?",
+			"confirm_button": "Confirm",
+			"cancel_button": "Cancel"
+		},
+		"order_received_modal": {
+			"content": "Check that you received all items in satisfactory condition (no return/refund required) before confirming receipt. Once you confirm, the order is completed.",
+			"confirm_button": "Confirm",
+			"cancel_button": "Cancel"
+		},
+		"order_return_refund_modal": {
+			"title": "Return/Refund",
+			"issue_received_items": {
+				"title": "I have received all of my items but there are issues",
+				"description": "I received item(s) that are incomplete, defective or wrong."
+			},
+			"issue_missing_items": {
+				"title": "I didn't receive some/all of my items",
+				"description": "Missing parcels/quantities/items, etc."
+			}
+		},
+		"request_return_refund": {
+			"title": "How Can We Help?",
+			"content": "What do you want to return/refund?",
+			"change_button": "Change",
+			"reminder": "If you have multiple products to replace, please submit all products in a single request",
+			"affected_quantity": "Affected Qty:",
+			"select_all_button": "Select All",
+			"confirm_button": "Confirm",
+			"edit_button": "Edit",
+			"submit_button": "Submit"
+		},
+		"return_refund_reason": {
+			"title": "Why do you want to return/refund?",
+			"reason": "Reason",
+			"description": "Description",
+			"missing": "Missing part of the order",
+			"wrong": "Wrong item (e.g. wrong size, or packaging)",
+			"damage": "Item is damaged",
+			"defective": "Expired or spoiled item",
+			"return_sealed": "Item is unopened and in original condition",
+			"parcel_not_delivered": "Parcel not delivered",
+			"empty_parcel": "Empty parcel",
+			"reason_placeholder": "Select a reason",
+			"description_placeholder": "Add any additional details if necessary"
+		},
+		"return_refund_details": {
+			"title": "Refund Details",
+			"item_subtotal": "Item Subtotal",
+			"shipping_total": "Shipping Total",
+			"order_total": "Order Total",
+			"actual_refund_amount": "Actual Refund Amount",
+			"refund_to": "Refund Method",
+			"coins_refundable": "Refundable Coins",
+			"redeemed": "Redeemed",
+			"coins": "Coins",
+			"order_id": "Order ID",
+			"view_more_details": "View More Details",
+			"view_less_details": "View Less Details",
+			"reason": "Reason",
+			"received_issue_reasons": {
+				"missing_parts": "Order Missing Items",
+				"wrong_item": "Wrong Item (e.g., incorrect size or packaging)",
+				"damaged_item": "Damaged Item",
+				"defective_product": "Expired or Defective Product",
+				"return_sealed": "Item Unopened and in Original Condition"
+			},
+			"not_received_reasons": {
+				"parcel_not_delivered": "Parcel Not Delivered",
+				"missing_parts": "Order Missing Items",
+				"empty_parcel": "Empty Parcel"
+			}
+		},
+		"proof": {
+			"title": "Proof",
+			"images": "Images"
+		},
+		"return_status_types": {
+			"PENDING": "Pending",
+			"IN_REVIEW": "In Review",
+			"CANCELLED": "Cancelled",
+			"APPROVED": "Approved",
+			"REJECTED": "Rejected",
+			"REFUNDED": "Refund Initiated",
+			"COMPLETED": "Refund Completed"
+		},
+		"return_status_steps": {
+			"IN_REVIEW": "In Review",
+			"APPROVED": "Approved",
+			"RETURN_RECEIVED": "Return Received",
+			"ITEM_VALIDATED": "Item Validated",
+			"COMPLETED": "Refund Completed"
+		}
+	},
+	"SubscriptionPage": {
+		"metadata": {
+			"title": "Subscription | MOOSAN Durian Club",
+			"description": "Subscription | MOOSAN Durian Club"
+		},
+		"response": {
+			"plan_not_found": "Plan not found",
+			"no_available_subscription_plans": "No available subscription plans",
+			"user_no_subscribe": "You are not subscribed to any plan",
+			"no_invoice": "No invoice found",
+			"no_billing_information_record": "No billing information record",
+			"switch_to_registered_country_region": "Please switch to the registered country or region to subscribe to this plan.",
+			"error": {
+				"INVALID_PAYMENT_METHOD": "Invalid payment method",
+				"INVALID_PLAN": "Invalid plan",
+				"USER_SUBSCRIBED_PLAN": "You have already subscribed to the plan",
+				"WALLET_NOT_FOUND": "Wallet not found",
+				"WALLET_INSUFFICIENT_BALANCE": "Insufficient balance"
+			}
+		},
+		"payment_methods": {
+			"credit_debit_card": "Credit or Debit Card",
+			"moosan_pay": "MoosanPay"
+		},
+		"plans": {
+			"title": "Plan",
+			"recommended": "Recommended",
+			"save": "Save {value}%",
+			"monthly_label": "Monthly",
+			"month_label": "mo.",
+			"billed_monthly": "billed {billingCycle}",
+			"current_plan": "Current Plan",
+			"change_plan_button": "Change Plan",
+			"confirm_plan_button": "Subscribe",
+			"subscribe_to": "Subscribe to {planName}",
+			"subscribe_button": "Subscribe"
+		},
+		"current_plan": {
+			"title": "Current Plan",
+			"no_subscribe": "You are not subscribed to any plan",
+			"per_month": "{amount} per month",
+			"due_date": "Your plan will expire on {date}",
+			"cancel_plan_button": "Cancel Plan",
+			"cancelled": "Your plan has been cancelled, but is still available until on {date}."
+		},
+		"unsubscribe_plan": {
+			"title": "Unsubscribe your plan",
+			"current_plan": "Current Plan",
+			"description": "Your plan will be cancelled, but is still available until on {date}.",
+			"cancel_plan_button": "Cancel Plan",
+			"cancel_button": "Cancel"
+		},
+		"billing_information": {
+			"title": "Billing Information",
+			"name": "Name",
+			"address": "Address",
+			"update_information_button": "Update Information",
+			"save_button": "Save",
+			"full_name": {
+				"label": "Full Name",
+				"placeholder": "Full Name",
+				"validate": {
+					"required": "Full Name is required"
+				}
+			},
+			"cca2": {
+				"label": "Dial Code",
+				"placeholder": "Dial Code",
+				"validate": {
+					"required": "Dial Code is required"
+				}
+			},
+			"phone_number": {
+				"label": "Phone Number",
+				"placeholder": "Phone Number",
+				"validate": {
+					"required": "Phone Number is required"
+				}
+			},
+			"address_line_1": {
+				"label": "Address Line 1",
+				"placeholder": "Address Line 1",
+				"validate": {
+					"required": "Address Line 1 is required"
+				}
+			},
+			"address_line_2": {
+				"label": "Address Line 2",
+				"placeholder": "Address Line 2",
+				"validate": {
+					"required": "Address Line 2 is required"
+				}
+			},
+			"city": {
+				"label": "City",
+				"placeholder": "City",
+				"validate": {
+					"required": "City is required"
+				}
+			},
+			"state": {
+				"label": "State",
+				"placeholder": "State",
+				"validate": {
+					"required": "State is required"
+				}
+			},
+			"postal_code": {
+				"label": "Postal Code",
+				"placeholder": "Postal Code",
+				"validate": {
+					"required": "Postal Code is required"
+				}
+			}
+		},
+		"invoice_history": {
+			"title": "Invoice History",
+			"status": {
+				"pending": "Pending",
+				"completed": "Paid",
+				"failed": "Failed",
+				"cancelled": "Cancelled"
+			}
+		}
+	},
+	"WalletPage": {
+		"metadata": {
+			"title": "My Wallet | MOOSAN Durian Club",
+			"description": "My Wallet | MOOSAN Durian Club"
+		},
+		"response": {
+			"no_transaction": "No transactions record",
+			"switch_to_registered_country_region": "Please switch to the registered country or region to top up your wallet.",
+			"no_details": "Invalid Transaction",
+			"error": "Internal Server Error"
+		},
+		"title": "MOOSAN Wallet",
+		"points": "Points",
+		"topup": {
+			"title": "Top Up",
+			"desc": "MOOSAN points Top Up",
+			"payment": "Payment Method",
+			"edit": "Edit",
+			"total": "Total Payment",
+			"pay": "Pay Now",
+			"cancel": "Cancel"
+		},
+		"payment_methods": {
+			"credit_debit_card": "Credit or Debit Card"
+		},
+		"history": {
+			"title": "Transactions History",
+			"search": "Search",
+			"last_7": "Last 7 Days",
+			"last_30": "Last 30 Days",
+			"last_year": "Last Year",
+			"amount": "Amount",
+			"date": "Date",
+			"payment": "Payment",
+			"topup": "Top Up"
+		},
+		"txn_details": {
+			"title": {
+				"payment": "Order Details",
+				"topup": "Reference Details"
+			},
+			"payment": "Payment Method",
+			"transaction": "Transaction Detail",
+			"invoice": "Invoice SN",
+			"receipt": "Receipt SN",
+			"reference": "Reference SN",
+			"status": {
+				"title": "Completed Time",
+				"pending": "Pending",
+				"failed": "Failed",
+				"cancelled": "Cancelled",
+				"completed": "Successful"
+			}
+		}
+	},
+	"NotFoundPage": {
+		"metadata": {
+			"title": "Page Not Found - Moosan Durian Club",
+			"description": "Moosan Durian Club"
+		},
+		"title": "The page you're looking for can't be found.",
+		"return_home_link": "Back to Home",
+		"return_dashboard_link": "Back to Dashboard"
+	},
+	"UnderMaintenancePage": {
+		"metadata": {
+			"title": "Page Under Maintenance - Moosan Durian Club",
+			"description": "Moosan Durian Club"
+		},
+		"title": "We'll be back.",
+		"description": "We're busy updating the website for you and will be back soon.",
+		"return_home_link": "Back to Home"
+	},
+	"Error": {
+		"response": {
+			"error": "系统错误",
+
+			"VERIFICATION_CODE_ERROR": "Verification code error",
+			"VERIFICATION_CODE_FAILED": "Failed to send the verification code",
+			"INVALID_VERIFICATION_CODE": "Invalid verification code",
+			"VERIFICATION_CODE_EXPIRED": "Verification code expired",
+
+			"INVALID_PLAN": "Invalid plan",
+			"WALLET_INSUFFICIENT_BALANCE": "Insufficient balance",
+
+			"WALLET_NOT_FOUND": "Wallet not found",
+			"PIN_NOT_ENABLED": "PIN not enabled",
+			"PIN_LOCKED": "PIN is locked, please try again after {value}",
+			"INVALID_PIN": "Invalid wallet PIN, {value} attempts left",
+			"PIN_ALREADY_ENABLED": "PIN already enabled",
+			"PIN_DECRYPTION_FAILED": "PIN decryption failed",
+			"INVALID_PIN_LENGTH": "Invalid PIN length",
+			"PIN_HASHING_FAILED": "PIN hashing failed",
+			"PIN_SAME_AS_OLD": "Cannot use the current PIN as the new PIN",
+			"WRONG_CURRENT_PASSWORD": "Current password does not match",
+			"SAME_WITH_CURRENT_PASSWORD": "The password cannot be the same as the old one",
+
+			"INVALID_PAYMENT_COUNTRY": "Invalid country for payment provider",
+			"INVALID_PAYMENT_METHOD": "Invalid payment method",
+			"INVALID_TRANSACTION_TYPE": "Invalid transaction type",
+			"INVALID_COUNTRY_ID": "Invalid country",
+			"COUNTRY_NOT_FOUND": "Country not found",
+			"INVALID_PHONE_NUMBER": "Invalid Phone Number",
+
+			"FAILED_TO_CREATE_TRANSACTION": "Failed to create transaction",
+			"FAILED_TO_REQUEST_QR_CODE": "Failed to request QR code",
+			"INVALID_PLAN_ID": "Invalid Plan",
+			"USER_SUBSCRIBED_PLAN": "You have already subscribed to the plan",
+
+			"NO_PENDING_TRANSACTION": "No pending transaction",
+			"DISCOUNT_PERCENTAGE_NEGATIVE": "Discount percentage cannot be negative",
+			"INVALID_AMOUNT": "Invalid amount for payment"
+		},
+		"INVALID_CREDENTIALS": "Invalid credentials",
+		"UNAUTHORIZED_ACCESS": "Unauthorized Access",
+		"SERVER_ERROR": "Server error",
+		"INCOMPLETE_DATA_FROM_SERVER": "INCOMPLETE_DATA_FROM_SERVER",
+		"CATEGORY_NOT_FOUND": "Category not found, please come back later",
+		"PRODUCT_NOT_FOUND": "Product not found, please come back later",
+		"CHECKOUT_ORDER_FAILED": "Checkout order failed",
+		"FILE": {
+			"INVALID_FILE_SIZE": "Maximum file size cannot excced {value} MB",
+			"INVALID_FILE_TYPE": "Invalid file type"
+		},
+		"return_home_link": "Back to Home"
+	},
+	"Payment": {
+		"metadata": {
+			"title": "Payment",
+			"description": "Payment"
+		},
+		"response": {
+			"error": "Error",
+			"switch_to_registered_country_region": "Please switch to the registered country or region to continue payment",
+			"success": "Payment successful",
+			"done": "Done",
+			"failed": "Payment Failed"
+		},
+		"title": "Payment Methods",
+		"no_payment_methods_available": "No payment methods are available.",
+		"waiting_payment_details": "Waiting for payment details...",
+		"payment_method_not_supported": "Payment method temporarily not supported",
+		"status": {
+			"pending": "Pending",
+			"completed": "Payment Successful",
+			"failed": "Payment Failed",
+			"cancelled": "Payment Cancelled"
+		},
+		"moosan_pay": {
+			"setup_pin": "Please setup 6-digit PIN",
+			"continue_button": "Continue to MoosanPay",
+			"pin": {
+				"label": "Please enter PIN linked to account",
+				"validate": {
+					"length": "PIN must be at least 6 characters",
+					"number": "PIN must contain only numbers",
+					"required": "New PIN is required"
+				}
+			},
+			"pay_button": "Pay",
+			"cancel_button": "Cancel"
+		},
+		"qr_pay": {
+			"title": "Scan to Pay",
+			"payment_amount": "To Pay {value}",
+			"payment_channel": "Use WeChat Pay or Alipay to scan the QR code",
+			"payment_terms": "By scanning the QR code, you agree to the <link1>Payment Terms</link1>",
+			"continue_button": "Continue to QR Pay",
+			"cancel_button": "Cancel"
+		}
+	},
+	"MyGamePage": {
+		"metadata": {
+			"title": "My Game | MOOSAN Durian Club",
+			"description": "My Game | MOOSAN Durian Club"
+		},
+		"mygame": {
+			"heading_game_card": "Game Card",
+			"Label_search": "Search",
+			"Label_redeem_game_card": "Redeem your Game Card",
+			"Label_redemption_histroy": "Redemption History",
+			"Label_enter_code": "Enter your code",
+			"Label_filter": "Filter",
+			"Label_filter_by_rarity": "Filter by Rarity",
+			"Label_cancel": "Cancel",
+			"Label_apply": "Apply"
+		}
+	}
+}

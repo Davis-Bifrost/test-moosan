@@ -1,0 +1,58 @@
+# Step 1: Establish the base image
+FROM node:18-alpine AS base
+
+# Step 2: Install pnpm globally in the base image
+RUN npm install -g pnpm
+
+# Step 3: Setup the dependencies stage
+FROM base AS deps
+RUN apk add --no-cache libc6-compat
+WORKDIR /app
+COPY package.json yarn.lock* package-lock.json* pnpm-lock.yaml* ./
+
+# Step 4: Install dependencies using the appropriate package manager
+RUN if [ -f yarn.lock ]; then yarn --frozen-lockfile; \
+    elif [ -f package-lock.json ]; then npm ci; \
+    elif [ -f pnpm-lock.yaml ]; then pnpm install --frozen-lockfile; \
+    else echo "Lockfile not found." && exit 1; \
+    fi
+
+# Step 5: Setup the builder stage
+FROM base AS builder
+WORKDIR /app
+
+# Step 6: Copy pnpm installation from the base to the builder stage
+COPY --from=base /usr/local/lib/node_modules /usr/local/lib/node_modules
+COPY --from=base /usr/local/bin/pnpm /usr/local/bin/pnpm
+
+# Step 7: Copy over the node_modules and source code
+COPY --from=deps /app/node_modules ./node_modules
+COPY . .
+
+# Step 8: Build the application
+RUN pnpm run build
+ 
+# Step 9: Setup the runner stage
+FROM base AS runner
+WORKDIR /app
+ 
+# Step 10: Prepare the environment for production
+ENV NODE_ENV production
+
+# Step 11: Setup the non-root user and group for running the application
+RUN addgroup --system --gid 1001 nodejs
+RUN adduser --system --uid 1001 nextjs
+
+# Step 12: Copy the necessary build artifacts to the runner stage
+COPY --from=builder /app/public ./public
+COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
+COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
+
+# Step 13: Set the non-root user for running the container
+USER nextjs
+
+# Step 14: Expose the port the application runs on
+EXPOSE 3001
+
+# Step 15: Set the default command for the container
+CMD ["node", "server.js"]

@@ -1,0 +1,62 @@
+[
+	{
+		"title": "props_card.props.mofazhongzi",
+		"obtain_propability_value": 0.3,
+		"src": "/images/main/games/props-mofazhongzi.webp",
+		"alt": "props_card.props.mofazhongzi"
+	},
+	{
+		"title": "props_card.props.huoyanbaoshi",
+		"obtain_propability_value": 0.5,
+		"src": "/images/main/games/props-huoyanbaoshi.webp",
+		"alt": "props_card.props.huoyanbaoshi"
+	},
+	{
+		"title": "props_card.props.duxun",
+		"obtain_propability_value": 1.3,
+		"src": "/images/main/games/props-duxun.webp",
+		"alt": "props_card.props.duxun"
+	},
+	{
+		"title": "props_card.props.fengyurupan",
+		"obtain_propability_value": 0.9,
+		"src": "/images/main/games/props-fengyurupan.webp",
+		"alt": "props_card.props.fengyurupan"
+	},
+	{
+		"title": "props_card.props.bianhua",
+		"obtain_propability_value": 0.3,
+		"src": "/images/main/games/props-bianhua.webp",
+		"alt": "props_card.props.bianhua"
+	},
+	{
+		"title": "props_card.props.mofazhongzi",
+		"obtain_propability_value": 0.3,
+		"src": "/images/main/games/props-mofazhongzi.webp",
+		"alt": "props_card.props.mofazhongzi"
+	},
+	{
+		"title": "props_card.props.huoyanbaoshi",
+		"obtain_propability_value": 0.5,
+		"src": "/images/main/games/props-huoyanbaoshi.webp",
+		"alt": "props_card.props.huoyanbaoshi"
+	},
+	{
+		"title": "props_card.props.duxun",
+		"obtain_propability_value": 1.3,
+		"src": "/images/main/games/props-duxun.webp",
+		"alt": "props_card.props.duxun"
+	},
+	{
+		"title": "props_card.props.fengyurupan",
+		"obtain_propability_value": 0.9,
+		"src": "/images/main/games/props-fengyurupan.webp",
+		"alt": "props_card.props.fengyurupan"
+	},
+	{
+		"title": "props_card.props.bianhua",
+		"obtain_propability_value": 0.3,
+		"src": "/images/main/games/props-bianhua.webp",
+		"alt": "props_card.props.bianhua"
+	}
+]
